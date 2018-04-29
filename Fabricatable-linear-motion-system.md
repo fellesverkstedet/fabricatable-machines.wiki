@@ -1,4 +1,4 @@
-# Fabricatable Rack and Pinion 
+# Rack and Pinion 
 The rack and pinion geometry is a central part of the fabricatable machines motion system.
 
 It consists of a small round pinion spur gear mounted on a motor. This pinion gear fits perfectly with the gear teeth of the rack. The motor rotates the pinion and it pushes on the rack teeth and thus creates linear motion. 
