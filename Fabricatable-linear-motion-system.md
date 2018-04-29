@@ -7,13 +7,22 @@ It consists of a small round pinion spur gear mounted on a motor. This pinion ge
 
 [Rack and pinion on wikipedia](https://en.wikipedia.org/wiki/Rack_and_pinion)
 ## Geometry
-The rack and pinion geometry in the fabricatable machines are based on a cycloid curve:
-
-[Cycloid math on Wolfram Alpa](http://mathworld.wolfram.com/Cycloid.html)
+The rack and pinion geometry in the fabricatable machines are based on a cycloid curve. 
 
 The reasons for this choise are primarily to allow easy 3-axis CNC milling of both rack and pinion and that it allows for a low backlash design. 
 
-_A comparison with involute gears [(wikipedia link)](https://en.wikipedia.org/wiki/Involute_gear) of the same sizes would be welcome._
+A cycloid is the curve described by a point on a rolling circle. This curve describes the path of the center of a pinion tooth.
+
+![Cycloid animation](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Cycloid_f.gif)
+
+_Animation by [Zorgit](https://commons.wikimedia.org/wiki/User:Zorgit)_
+
+[Cycloid math on Wolfram Alpa](http://mathworld.wolfram.com/Cycloid.html)
+
+![Cycloid with radius 1 ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_radius_1_with_scale.svg)
+
+This curve is a .SVG file of a cycloid for a pinion with radius 1 _(Made with [http://fooplot.com](http://fooplot.com))_ It can be downloaded and and scaled, here is a [clean version without the axis and grid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1.svg) 
+and an [Inkscape friendly version](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1_inkscape.svg)
 
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the it is rotated with. A large pinion will give a small force and vice versa.
