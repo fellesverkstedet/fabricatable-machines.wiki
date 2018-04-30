@@ -25,7 +25,7 @@ This curve is a .SVG file of a cycloid for a pinion with radius 1 _(Made with [h
 and an [Inkscape friendly version](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1_inkscape.svg)
 
 ## Pinion size and maximum rack pushing force
-The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the it is rotated with. A large pinion will give a small force and vice versa.
+The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
 
 Pcirc = Effective circumference of the pinion
 
