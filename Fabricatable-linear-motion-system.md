@@ -50,7 +50,7 @@ Fmax = 3 / 0.0095 = 314 N
 
 _Please note that these are theoretical max values, friction will lower the actual value_
 
-#Using a stepper motor
+# Using a stepper motor
 
 All fabricatable machines so far uses stepper motors. The reasons for this are that they are easy to control, cheap and common. Many stepper motors have a built in position resolution of 200 steps per revolution. Gearboxes or micro-stepping drivers can be used to increase the position resolution. However gearboxes add cost, weight and can be a source of backlash. 
 
