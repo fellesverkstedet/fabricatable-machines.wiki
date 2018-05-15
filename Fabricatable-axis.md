@@ -6,8 +6,8 @@ It consists of a small round pinion spur gear mounted on a motor. This pinion ge
 ![Rack and pinion gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/chamferrail/img/rack_n_pinion.gif)
 
 [Rack and pinion on wikipedia](https://en.wikipedia.org/wiki/Rack_and_pinion)
-## Geometry
-The rack and pinion geometry in the fabricatable machines are based on a cycloid curve. 
+## Cycloid Geometry
+The rack and pinion geometry in the fabricatable machines are so far based on a cycloid curve. 
 
 The reasons for this choise are primarily to allow easy 3-axis CNC milling of both rack and pinion and that it allows for a low backlash design. 
 
@@ -23,6 +23,43 @@ _Animation by [Zorgit](https://commons.wikimedia.org/wiki/User:Zorgit)_
 
 This curve is a .SVG file of a cycloid for a pinion with radius 1 _(Made with [http://fooplot.com](http://fooplot.com))_ It can be downloaded and and scaled, here is a [clean version without the axis and grid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1.svg) 
 and an [Inkscape friendly version](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1_inkscape.svg)
+
+## Involute geometry
+
+Most industrial rack and pinion systems use gear profiles based on the involute curve.
+
+There are two main ways of generating involute rack and pinon geometry. Generating the pinion curve for a know rack or designing a rack tooth profile and "cutting" the pinion to match it.
+
+Standard involute curve [Math](http://mathworld.wolfram.com/CircleInvolute.html)
+
+An umodified rack and pinon based on the involute curve would have completely straight flat sides on the rack teeth and the pinion teeth sides would follow the curve of a spiral. The kind of spiral you get if you unwind a piece of string from an axis. 
+
+Involute spiral
+
+![Involute spiral](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_spiral.svg)
+
+[Clean curve for CAD](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_clean_origo_in_corner.svg)
+
+_(Made with [http://fooplot.com](http://fooplot.com))_ 
+
+Straight rack teeth
+
+![Straight rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Tip_radius.jpg)
+
+_Made by [GearHeads](https://en.wikipedia.org/wiki/User:GearHeads)[CC_BY_SA-3.0](http://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons_
+
+However, the geometry is often modified slightly to increase performance, smooth running, reduce wear, increase strength or for manufacturing reasons.
+
+[Modifying the involute profile](https://khkgears.net/new/gear_knowledge/gear_technical_reference/involute_gear_profile.html)
+
+### Proof of concept invote rack and pinion for fabricatable machines
+
+[STEP model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack_STEP.step)
+[Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack.f3d)
+
+![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
+
+![Drawing involute rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_and_pinion_36mm.JPG)
 
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
@@ -109,30 +146,5 @@ In summary No, the advantages outweigh the drawbacks in the case for micro-stepp
 
 [About ~10% torque loss from microstepping vs full step](https://www.linengineering.com/news/in-the-media/how-to-use-microstepping-to-get-more-torque/) _(Contradicts other sources)_
 
-## Involute rack and pinion - Theory
-Most industrial rack and pinion systems use gear profiles based on the involute curve.
 
-There are two main ways of generating involute rack and pinon geometry. Generating the pinion curve for a know rack or designing a rack tooth profile and "cutting" the pinion to match it.
-
-Standard involute curve [Math](http://mathworld.wolfram.com/CircleInvolute.html)
-
-An umodified rack and pinon based on the involute curve would have completely straight flat sides on the rack teeth and the pinion teeth sides would follow the curve of a spiral. The kind of spiral you get if you unwind a piece of string from an axis. 
-
-Involute spiral
-
-![Involute spiral](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_spiral.svg)
-
-[Clean curve for CAD, scale your import so that the box is 20 mm](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_clean.svg)
-
-_(Made with [http://fooplot.com](http://fooplot.com))_ 
-
-Straight rack teeth
-
-![Straight rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Tip_radius.jpg)
-
-_Made by [GearHeads](https://en.wikipedia.org/wiki/User:GearHeads)[CC_BY_SA-3.0](http://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons_
-
-However, the geometry is often modified slightly to increase performance, smooth running, reduce wear, increase strength or for manufacturing reasons.
-
-[Modifying the involute profile](https://khkgears.net/new/gear_knowledge/gear_technical_reference/involute_gear_profile.html)
 
