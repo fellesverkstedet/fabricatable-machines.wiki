@@ -109,3 +109,30 @@ In summary No, the advantages outweigh the drawbacks in the case for micro-stepp
 
 [About ~10% torque loss from microstepping vs full step](https://www.linengineering.com/news/in-the-media/how-to-use-microstepping-to-get-more-torque/) _(Contradicts other sources)_
 
+## Involute rack and pinion - Theory
+Most industrial rack and pinion systems use gear profiles based on the involute curve.
+
+There are two main ways of generating involute rack and pinon geometry. Generating the pinion curve for a know rack or designing a rack tooth profile and "cutting" the pinion to match it.
+
+Standard involute curve [Math](http://mathworld.wolfram.com/CircleInvolute.html)
+
+An umodified rack and pinon based on the involute curve would have completely straight flat sides on the rack teeth and the pinion teeth sides would follow the curve of a spiral. The kind of spiral you get if you unwind a piece of string from an axis. 
+
+Involute spiral
+
+![Involute spiral](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_spiral.svg)
+
+[Clean curve for CAD, scale your import so that the box is 20 mm](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_clean.svg)
+
+_(Made with [http://fooplot.com](http://fooplot.com))_ 
+
+Straight rack teeth
+
+![Straight rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Tip_radius.jpg)
+
+_Made by [GearHeads](https://en.wikipedia.org/wiki/User:GearHeads)[CC_BY_SA-3.0](http://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons_
+
+However, the geometry is often modified slightly to increase performance, smooth running, reduce wear, increase strength or for manufacturing reasons.
+
+[Modifying the involute profile](https://khkgears.net/new/gear_knowledge/gear_technical_reference/involute_gear_profile.html)
+
