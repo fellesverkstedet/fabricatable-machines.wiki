@@ -59,8 +59,6 @@ However, the geometry is often modified slightly to increase performance, smooth
 
 ![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
 
-![Drawing involute rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_and_pinion_36mm.JPG)
-
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
 
