@@ -59,6 +59,12 @@ However, the geometry is often modified slightly to increase performance, smooth
 
 ![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
 
+Vs cycloid
+
+![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_rack_n_pinion.gif)
+
+Both use 40mm effective dia and 8 mm core.
+
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
 
