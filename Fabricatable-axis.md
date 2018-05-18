@@ -50,11 +50,15 @@ _Made by [GearHeads](https://en.wikipedia.org/wiki/User:GearHeads)[CC_BY_SA-3.0]
 
 However, the geometry is often modified slightly to increase performance, smooth running, reduce wear, increase strength or for manufacturing reasons.
 
-[Modifying the involute profile](https://khkgears.net/new/gear_knowledge/gear_technical_reference/involute_gear_profile.html)
+[Modifying the involute profile](https://khkgears.net/new/gear_knowledge/gear_technical_reference/involute_gear_profile.html) 
 
 ### Proof of concept invote rack and pinion for fabricatable machines
 
+Base configuration: Pressure angle 6.8 deg, pitch 5 mm, 8 teeth, module 1.5915 mm, base circle Ø12,64 mm.
+Modifications: Rack tooth tip rounded to reduce undercut.
+
 [STEP model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack_STEP.step)
+
 [Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack.f3d)
 
 ![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
@@ -64,6 +68,14 @@ Vs cycloid
 ![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_rack_n_pinion.gif)
 
 Both use 40mm effective dia and 8 mm core.
+
+Involute
+
+![Involute](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_both_position.JPG)
+
+Cycloid
+
+![Cycloid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_both_position.JPG)
 
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
