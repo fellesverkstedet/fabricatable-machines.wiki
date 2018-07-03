@@ -32,6 +32,8 @@ The test results were very promising.
 
 The next step is to make a dust protection system. For this I am developing standardized 3D-printed parts. 14 of 36 of the rollers will have the same dust cover and the same viper holder will be used 4 times per axis. The remaining dust covers are work-in-progress.
 
+[Video of a test of the viper block (youtube)](https://www.youtube.com/watch?v=KTSRfEKhfqE)
+
 ### Files
 
 [Fusion 360 model of dust cover with cutter](https://a360.co/2KH44RR)
