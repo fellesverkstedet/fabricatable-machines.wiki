@@ -1,7 +1,7 @@
-![Rack and pinion gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/chamferrail/img/rack_n_pinion.gif)
-
 A *fabricatable machine* is a computer-controlled fabrication machine that can be made using a standard set of existing computer-controlled machines; with minimal use of speciality parts, processes or skills.
 The type of machines include CNC-milling, lasercutter, and 3d-printers.
+
+![Humphrey rail](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/02humphrey-detail-of-joined-updside-down-rails.jpg)
 
 We want to enable individuals and communities to build their own production machines, to expand their own capabilities.
 Build more machines to increase production, build cheaper to increase availability, or build specialized machines tailored for specific purposes.
