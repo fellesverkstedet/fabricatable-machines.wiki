@@ -1,6 +1,10 @@
+Here you instructions on how to use the fabricatable machines out in the wild:
+
+# [Hattori1](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc)
+
 Hattori1 is currently available for public use at bitraf hackerspace in Oslo, Norway. You need to take a course before you can use the machine. Courses are announced on bitrafs [meetup page](https://www.meetup.com/bitraf/events/).
 
-# Preparing the machine
+### Preparing the machine
 - Make sure the machine is off by pressing the **red off button** on the left side of the machine
 - Insert your bit in the spindle *(collets and wrenches are in the door)*
 - Pull the bed out of the machine.
@@ -11,7 +15,7 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Press the connect icon in top middle of the screen
 - Start the spindle warmup routine *(desktop/hattori_config/warmup_routine.gcode)*
 
-# Setting up a job in V-Carve
+### Setting up a job in V-Carve
 - Start the desktop computer to the left of Hattori *(make sure it boots in Windows, the postprocessor is currently only installed there)*
 - Start V-Carve
 - Create a new file
@@ -21,7 +25,7 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Set XY datum position to bottom left
 - Hit **OK**
 
-# Creating a toolpaths with V-Carve
+### Creating a toolpaths with V-Carve
 - Vectric has good tutorials on creating toolpaths with V-Carve [here](http://support.vectric.com/tutorials/V9/?software=3&category=1&order=1). There are also regular courses in V-Carve at [bitraf](https://www.meetup.com/bitraf/events/).
 - On Hattori we always work with X and Y zero at the bottom left corner off the bed. The white canvas in V-Carve is the same size as Hattoris bed *(150mm x 220mm)*. Use the canvas and measurement tape to place the parts in the correct position in V-Carve.
 - There is a tool library set up with recommended bit settings for Hattori
@@ -29,13 +33,13 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Your pass depth should be about 40% less than you would set up on a shopbot. *(Because the motors and spindle is not as powerful as on the shopbot)*
 - When cutting out parts you should add 0.5mm extra cut depth. *(no need for more than 0.5mm because the autohoming is very precise)*
 
-# Exporting toolpaths from V-Carve
+### Exporting toolpaths from V-Carve
 - Double check that you have entered the correct material thickness in the job setup
 - Click the floppy disk icon to enter the toolpath export menu *(on the right hand panel)*
 - Make sure the Hattori post processor is selected from the drop down menu
 - Hit the **Save toolpath(s)** button and save the job in your personal dropbox folder at bitraf
 
-# Running your job
+### Running your job
 - Turn off the machine
 - Insert the bed
 - Close the safety door
@@ -46,19 +50,19 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Double check the the correct bit and material is in the machine
 - Press the magic **green play button** in the top right corner off the screen.
 
-# Safety
+### Safety
 - Never leave the machine while it is running
 - Never open the safety door while the machine is running
 - Don't hesitate to hit the red emergency button if something goes wrong *(it wont harm the machine to hit the e-stop)*
 - You can both pause and stop a job from the interface
 - Always make sure the machine is off when changing bits
 
-# When you are done
+### When you are done
 - Vacuum clean the machine thoroughly
 - Remove your material from the bed and your bit from the spindle
 - If you did a commercial job you pay for the cutting time in the iZettle downstairs *(commercial is when someone pays you to fabricate something for them or you are planning to sell what you are fabricating)*
 
-# Classic mistakes and troubleshooting
+### Classic mistakes and troubleshooting
 - You forgot to turn on the machine before starting a job *(the control software goes in alarm mode, disconnect and connect again for a fresh start)*
 - You specified the wrong material thickness in the v-carve job setup
 - You use the wrong post processor when exporting a job
@@ -67,15 +71,15 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Bitrafs Slack CNC channel is a great place to get help
 - The [Issues forum](https://github.com/fellesverkstedet/fabricatable-machines/issues) of this repo is also a good place to get help and suggest improvements
 
-# Using other CAM software
+### Using other CAM software
 - You can, but you have to run the home_all_axes.gcode job in the Hattori config folder before running a job.
 - Running the home all axes job will set Z zero beneath your material and in the bottom left corner off the bed
 - If you have to you can jog the machine around like a peasant and set manual zero positions as needed
 
-# Happy cnc milling!
+### Happy cnc milling!
 - Don't forget to share pictures in the bitraf communication channels
 
-# Want to make your own Hattori?
+### Want to make your own Hattori?
 - Source files and instructions [here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc)
 
 
