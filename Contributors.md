@@ -10,8 +10,8 @@ The fabricatable machines project is developed by an informal and globally distr
 
 
 Anyone is welcome to join this project. Here are various ways to contribute:
-- Add new files or improve existing ones with pull request
+- Add new files or improve existing ones with a pull request
 - Ask questions on the issues page
 - Answer questions on the issues page
 - Edit and expand this wiki
-- Fabricate one the machines locally and spread the word!
+- Fabricate one of the machines locally and spread the word!
