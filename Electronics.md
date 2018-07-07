@@ -1,12 +1,12 @@
-*please help improve this page*
+*(please help improve this page)*
 
-zhe brain!
+zhe brains!
 
 ### [Grbl on arduino](https://github.com/gnea/grbl/wiki)
 
 ### [Redeem on beaglebone black](https://replicape.github.io/)
 
-or, properly fabricatble you can
+or fabricate your own
 
 ### [Fab your own grbl controller](https://github.com/satshakit/satshakit)
 
