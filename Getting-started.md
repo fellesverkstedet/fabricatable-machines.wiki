@@ -1,3 +1,5 @@
+*(please help improve this page)*
+
 So you want to fab your own machine? Awesome!
 
 There is a lot of info and files in this repo, so here is guide to getting started:
