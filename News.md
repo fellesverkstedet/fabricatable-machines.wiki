@@ -2,6 +2,12 @@
 *June 2018*
 - Discussion on the limitations of heavy weight machines and plain bearings [here](https://github.com/fellesverkstedet/fabricatable-machines/issues/14)
 
+# [Multiheaded 3D printer in development](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
+*May 2018*
+
+[![Hulti](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hulti-multiheaded-3d-printer/img/Concept/concept_drawing-01.png)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
+Frikk Fossdal is doing a PhD on multiheaded machine toolpaths and controll. He is using the chamfer rail system to quickly create the multiheaded large format 3D printer he needs to test his research.
+
 # [Humphrey - Large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc)
 *June-July 2017, by Jens Dyvik and Alex Schaub*
 
