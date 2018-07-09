@@ -44,7 +44,7 @@ Frikk Fossdal is doing a PhD on multiheaded machine toolpaths and controll. He i
 # [Hattori - Small format CNC Mill and 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc)
 *June-September 2017, by Jens Dyvik, Torbjørn Nordvik Helgesen, Charlie Banthorpe, Jakob Nilsson and Erling Knudsen*
 
-![*CNC mill version on the left, 3D printer version on the right*](./hattori-small-format-cnc/img/Hattori_CNCmill_and_3Dprinter.jpg)
+![*CNC mill version on the left, 3D printer version on the right*](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori_CNCmill_and_3Dprinter.jpg)
 *CNC mill version on the left, 3D printer version on the right*
 
 * A solid, small-format desktop CNC platform for CNC milling and 3D printing
@@ -62,8 +62,8 @@ Frikk Fossdal is doing a PhD on multiheaded machine toolpaths and controll. He i
 *September 2017, by Jakob Nilsson*
 
 Now we have a rack and pinon generator for Autodesk Fusion360 as well!
-![Overview](chamferrail/Fusion360/img/overview.jpg)
-![Master Dimensions](chamferrail/Fusion360/img/master_dimensions.jpg)
+![Overview](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/chamferrail/Fusion360/img/overview.jpg)
+![Master Dimensions](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/chamferrail/Fusion360/img/master_dimensions.jpg)
 
 Fully parametric and jointed!
 
@@ -88,9 +88,9 @@ Full documentation and source files ![here](http://archive.fabacademy.org/archiv
 # [Hank - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hank-medium-format-cnc)
 *March 2017, by Jens Dyvik and Alex Schaub*
 
-![parts](./hank-medium-format-cnc/img/hank-part-overview.jpg)
+![parts](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/img/hank-part-overview.jpg)
 
-![hank](./hank-medium-format-cnc/img/hank-first-cut.jpg)
+![hank](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/img/hank-first-cut.jpg)
 
 * A gantry based CNC milling machine where a substantial amount of the parts can be fabricated on a CNC mill
 * Linear rails, rack, pinion and glide blocks can all be fabricated on a conventional CNC milling machine
@@ -103,20 +103,20 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 ### Status
 **Obsolote. The test machine has been disassembled and axis parts re-used for new experiements**
 
-[Rhino source](./hank-medium-format-cnc/hank-cnc-mill-3dm.zip)
+[Rhino source](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/hank-cnc-mill-3dm.zip)
 
-[STEP 3D](./hank-medium-format-cnc/hank-cnc-mill-stp.zip)
+[STEP 3D](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/hank-cnc-mill-stp.zip)
 
-[DXF 2D](./hank-medium-format-cnc/hank-cnc-mill-dxf.zip)
+[DXF 2D](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/hank-cnc-mill-dxf.zip)
 
 
 
 # [Chamfer Rail](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/chamferrail)
 *December 2016 / March 2017, by Jens Dyvik*
 
-![Chamfer rail on cnc bed](./chamferrail/img/16detail.JPG)
+![Chamfer rail on cnc bed](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/chamferrail/img/16detail.JPG)
 
-![Chamfer rail 320mm axis](./chamferrail/img/33back-side.JPG)
+![Chamfer rail 320mm axis](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/chamferrail/img/33back-side.JPG)
 
 * A linear actuator with rack & pinion drive system, designed to be CNC-milled.
 * This is a simplified version of the axis system from [V-bird](#V-bird) and [Simple Gantry](#simple-gantry),
@@ -145,9 +145,9 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 # [Award Plotter - CNC mill variation](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter)
 *December 2016, by Jens Dyvik*
 
-![Machine cutting spanner for its own ER11 collet](./award-plotter/img/27-5mm-aluminium-cut-with-trochoidal-milling-strategy-at-5mm-pass-depth.JPG)
+![Machine cutting spanner for its own ER11 collet](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/27-5mm-aluminium-cut-with-trochoidal-milling-strategy-at-5mm-pass-depth.JPG)
 
-![Fab Lab ISP](./award-plotter/img/32FabISP-programmer-milled-with-0.4mm-bit-USB-for-scale.JPG)
+![Fab Lab ISP](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/32FabISP-programmer-milled-with-0.4mm-bit-USB-for-scale.JPG)
 
 * CNC mill experiment from extra parts left after award plotter trophy
 * Chamferrail rack and pinion based Z-axis
@@ -159,9 +159,9 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 ### Status
 **No longer developed**
 
-[Rhino source](./award-plotter/320%20x%20160%20CNC%20mill%20version.3dm)
+[Rhino source](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/320%20x%20160%20CNC%20mill%20version.3dm)
 
-[3D Step](./award-plotter/320%20x%20160%20CNC%20mill%20version.stp)
+[3D Step](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/320%20x%20160%20CNC%20mill%20version.stp)
 
 
 
@@ -170,7 +170,7 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 # [Award Plotter](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter)
 *October 2016, by Jens Dyvik, Graham Hayward, Hans Christian Skovholt and Erling Knudtsen*
 
-![Trophy for the 2016 Oslo Innovation Award - printing diploma on stage](./award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)
+![Trophy for the 2016 Oslo Innovation Award - printing diploma on stage](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)
 
 * Pen plotter
 * Trophy for the 2016 Oslo Innovation Award
@@ -180,11 +180,11 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 ### Status
 **No longer developed**
 
-[Rhino source](./award-plotter/award-plotter.3dm)
+[Rhino source](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/award-plotter.3dm)
 
-[3D Step](./award-plotter/award-plotter-3D-STEP.stp)
+[3D Step](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/award-plotter-3D-STEP.stp)
 
-[2D Dxf](./award-plotter/award-plotter-2D-DXF.dxf)
+[2D Dxf](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/award-plotter-2D-DXF.dxf)
 
 
 
@@ -193,7 +193,7 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 # [Sheet maker 160mm x 160mm](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/sheet-maker)
 *October 2016, by Jens Dyvik*
 
-![Sheet masker and tow pressed PLA sheets](./sheet-maker/img/15-jig-and-test-pressing-pla.jpg)
+![Sheet masker and tow pressed PLA sheets](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/sheet-maker/img/15-jig-and-test-pressing-pla.jpg)
 
 * Compression mold for recylcling plastic waste into sheet material
 * Works well with PLA from 3D prints
@@ -206,9 +206,9 @@ Further documentation in repo subfolder [README](https://github.com/fellesverkst
 ### Status
 **Currently being tested**
 
-[Rhino source](./sheet-maker/sheet-maker.3dm)
+[Rhino source](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/sheet-maker/sheet-maker.3dm)
 
-[2D Dxf](./sheet-maker/export/mini%20sheet%20maker%20test%20-%20160mm%20x%20160mm%20-%20milling%20files%20for%2010mm%20aluminum.dxf)
+[2D Dxf](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/sheet-maker/export/mini%20sheet%20maker%20test%20-%20160mm%20x%20160mm%20-%20milling%20files%20for%2010mm%20aluminum.dxf)
 
 Goal: A fabricatable system for making shopBot sized sheets from waste in a fab lab
 
@@ -236,7 +236,7 @@ Goal: A fabricatable system for making shopBot sized sheets from waste in a fab 
 # [V-bird](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
 *August 2016, by Jens Dyvik and Jon Nordby*
 
-![Vbird at Fab12 China](./simple-gantry/img/Vbird-at-fab12-china.JPG)
+![Vbird at Fab12 China](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/Vbird-at-fab12-china.JPG)
 
 * Presented during the [FAB12 conference](http://fab12.fabevent.org/).
 * Standardized axis
@@ -257,13 +257,13 @@ Our first complete XY platform designed to be fabricated in a Fablab.
 It can be used to build custom digital fabrication machines, from laserengraving to light-duty milling.
 Initial prototype is for a gantry-based vinyl/laser-cutter. Video from fabricating the first gantry rig [here](https://youtu.be/k9ujdUikcWI)
 
-![Laserengraving using diode-laser](./simple-gantry/img/laserengraving.jpg)
+![Laserengraving using diode-laser](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/laserengraving.jpg)
 
-![First gantry prototype fabricated on Shopbot](./simple-gantry/img/simple%20gantry%20640%20x%20320%20test.JPG)
+![First gantry prototype fabricated on Shopbot](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/simple%20gantry%20640%20x%20320%20test.JPG)
 
-![First prototype linear axis fabricated on Shopbot](./simple-gantry/img/simplegantry-firstaxis.jpg)
+![First prototype linear axis fabricated on Shopbot](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/simplegantry-firstaxis.jpg)
 
-![Machine builder interface](./simple-gantry/img/machine%20builder%20interface%20-%20simple%20gantry%20640%20x%20320.png)
+![Machine builder interface](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/machine%20builder%20interface%20-%20simple%20gantry%20640%20x%20320.png)
 
 ### Status
 **No longer developed**
@@ -279,7 +279,7 @@ Initial prototype is for a gantry-based vinyl/laser-cutter. Video from fabricati
 
 Laserengraving
 
-![Laserengraving in plywood](./simple-gantry/img/laserengraving-helloworld.jpg)
+![Laserengraving in plywood](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/laserengraving-helloworld.jpg)
 
 * 10mm/s workspeed, 20 mm/s jog, 0.9 Amps laser power.
 * Gcode generated by Cura, from a STL.
@@ -294,7 +294,7 @@ Laserengraving
 # [V carved rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/CNC%20milled%20rack%20and%20pinion/V%20carved%20rack%20and%20pinion)
 *September 2015, by Jens Dyvik*
 
-![V-Carved rack and pinion with V-wheels](./Module development/CNC milled rack and pinion/V carved rack and pinion/Pictures/V-carved rack and pinion9-assembled.JPG)
+![V-Carved rack and pinion with V-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module development/CNC milled rack and pinion/V carved rack and pinion/Pictures/V-carved rack and pinion9-assembled.JPG)
 
 * Test of a tecnnique for making rack and pinion geometry by moving a v-bit along a specific angle
 * Seemed promising, but required sofisticated milling skils and tooolpath software
@@ -309,7 +309,7 @@ Laserengraving
 # [Engraved rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/Engraved%20rack%20and%20pinion)
 *April 2015, by Jens Dyvik*
 
-![Engraved rack and pinion with SLA printed pinion and v-wheels](./Module development/Engraved rack and pinion/IMG_7400.JPG)
+![Engraved rack and pinion with SLA printed pinion and v-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module development/Engraved rack and pinion/IMG_7400.JPG)
 
 * Test of CNC mill v-bit engraved rack with SLA 3D printed pinions and V-wheels
 * Sla 3D prints tends to shrink over time
@@ -322,7 +322,7 @@ Laserengraving
 # [Column rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/Column%20rack%20and%20pinion)
 *January 2015, by Jens Dyvik and Jon Nordby*
 
-![Column rack and pinion](./Module%20development/Column%20rack%20and%20pinion/IMG_7230.JPG)
+![Column rack and pinion](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module%20development/Column%20rack%20and%20pinion/IMG_7230.JPG)
 * Test of making linear motion with a column and carriage
 * Is a bad idea bacouse a column can only be attached at top and botoom
 * Makes a weak structure, and a complicated acrriage to farbricate
