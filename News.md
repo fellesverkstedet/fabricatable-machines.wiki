@@ -1,3 +1,17 @@
+# [The fabricatable machines team is going to FAB14](http://www.fab14.org/)
+*July 9th, 2018*
+
+[![fab14](http://www.fab14.org/img/carousel/main_blue.png)](http://www.fab14.org/)
+We will be at the annual Fab Fab conference, 16-22 of July. This year the conference is in Toulouse, France. Frikk Fossdal will be demoing his [Hulti](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md) multiheaded 3D printer build in progress and Jakob will bring his portable [Hector](http://archive.fabacademy.org/archives/2017/fablabverket/students/100/web/projects/diy_cnc/index.html) milling machine. A Humphrey v3 is in the making that might make the flight too. Let us know in the [forum](https://github.com/fellesverkstedet/fabricatable-machines/issues) if you would like to meet up and geek out about fabbing machines!
+
+
+# [Experiments with inline skate wheel axis in progress](https://youtu.be/7Ns-z3jZd3Q)
+*July 9th, 2018*
+
+The goal is to be able to make large machines really fast and cheap to fabricate, yet have decent precision. The large diameter of the wheels should ensure low rolling resistance despite the axis being milled from wood. The rubber wheels will help with vibration dampening, but could also make a milling machine to loose. The biggest challenge is to mount the wheels in a stiff and easy way, and to source high quality wheels and bearings. Cheap bearings have low rotational stiffness, even when you have two in a row.
+- [Video](https://youtu.be/7Ns-z3jZd3Q)
+- [Source files](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/new-dev-files/folke)
+
 # [Experiments with bearing based axes in progress](https://github.com/fellesverkstedet/fabricatable-machines/issues/14)
 *June 2018*
 - Discussion on the limitations of heavy weight machines and plain bearings [here](https://github.com/fellesverkstedet/fabricatable-machines/issues/14)
