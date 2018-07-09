@@ -45,11 +45,11 @@ Good to study to learn what went wrong, or to help improve.
 [![award pen](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter)
 *A pen plotter custom made as a trophy for Oslo Innovation Award 2017. Was started on stage by the crown princess of Norway with a push of a g-code starting button on the machine.*
 
-### [TapeXY](https://github.com/jonnor/tapecore/tree/master/README.md#tapexy)
+### [TapeXY - laser cutter](https://github.com/jonnor/tapecore/tree/master/README.md#tapexy)
 [![tape xy](https://raw.githubusercontent.com/jonnor/tapecore/master/doc/tapexy-second.jpg)](https://github.com/jonnor/tapecore/tree/master/README.md#tapexy)
 *A laser cut lasercutter with corexy fishing line drive system*
 
-### [V-bird](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
+### [V-bird - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
 [![v-bird](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/Vbird-at-fab12-china.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
 *A milling machine hacked together at FAB12 China, from axes made during axes making workshop*
 
