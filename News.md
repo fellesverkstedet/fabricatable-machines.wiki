@@ -289,12 +289,10 @@ Laserengraving
 
 
 
-
-
 # [V carved rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/CNC%20milled%20rack%20and%20pinion/V%20carved%20rack%20and%20pinion)
 *September 2015, by Jens Dyvik*
 
-![V-Carved rack and pinion with V-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module development/CNC milled rack and pinion/V carved rack and pinion/Pictures/V-carved rack and pinion9-assembled.JPG)
+![V-Carved rack and pinion with V-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module%20development/CNC%20milled%20rack%20and%20pinion/V%20carved%20rack%20and%20pinion/Pictures/V-carved%20rack%20and%20pinion9-assembled.JPG)
 
 * Test of a tecnnique for making rack and pinion geometry by moving a v-bit along a specific angle
 * Seemed promising, but required sofisticated milling skils and tooolpath software
@@ -306,10 +304,10 @@ Laserengraving
 
 
 
-# [Engraved rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/Engraved%20rack%20and%20pinion)
+# Engraved rack and pinion
 *April 2015, by Jens Dyvik*
 
-![Engraved rack and pinion with SLA printed pinion and v-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module development/Engraved rack and pinion/IMG_7400.JPG)
+![Engraved rack and pinion with SLA printed pinion and v-wheels](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module%20development/Engraved%20rack%20and%20pinion/IMG_7400.JPG)
 
 * Test of CNC mill v-bit engraved rack with SLA 3D printed pinions and V-wheels
 * Sla 3D prints tends to shrink over time
@@ -319,7 +317,7 @@ Laserengraving
 
 
 
-# [Column rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/Column%20rack%20and%20pinion)
+# Column rack and pinion
 *January 2015, by Jens Dyvik and Jon Nordby*
 
 ![Column rack and pinion](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/Module%20development/Column%20rack%20and%20pinion/IMG_7230.JPG)
