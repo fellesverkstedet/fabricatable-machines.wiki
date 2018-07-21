@@ -32,6 +32,9 @@ These machines are recommended for reproduction
 
 # Experimental and retired machines
 Good to study to learn what went wrong, or to help improve.
+### [Experimental machine by Fab Lab Digicsope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
+[![digiscope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/files/Adricen/img/P1070182.JPG)](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
+*Multiple purpose machine by Fab Academy students at Fab Lab Digiscope*
 
 ### [Hank - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
 [![Hank - medium format CNC mill](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/img/hank-first-cut.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
