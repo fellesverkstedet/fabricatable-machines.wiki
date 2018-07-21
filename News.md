@@ -1,8 +1,7 @@
 # [Fab 14 video walkthrough](https://youtu.be/syCI9m8QGj4)
 *July 21st, 2018*
 [![Fab 14 video walkthrough](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/wiki-media/img/fab14still.jpg)](https://youtu.be/syCI9m8QGj4)
-Short video on what the fabricatable machines team did at FAB14, the annual Fab Lab confererence
-
+Short video on what the fabricatable machines team did at FAB14, the annual Fab Lab conference. A great documentation of his personal experience at FAB14 by Torbjørn Nordvik Helgesen is available [here](http://www.thnordvik.com/fab14touluse).
 
 # [The fabricatable machines team is going to FAB14](http://www.fab14.org/)
 *July 9th, 2018*
