@@ -26,8 +26,8 @@ These machines are recommended for reproduction
 [![Hattori4](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori4-at-kuben-vgs.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc/README.md)
 *A beefed up version that can mill upside down and is suitable for educational environments*
 
-### [Hector - luggage based CNC platform](http://archive.fabacademy.org/archives/2017/fablabverket/students/100/web/projects/diy_cnc/index.html)
-[![Hector](http://archive.fabacademy.org/archives/2017/fablabverket/students/100/presentation.png)](http://archive.fabacademy.org/archives/2017/fablabverket/students/100/web/projects/diy_cnc/index.html)
+### [Hector - luggage based CNC platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
+[![Hector in FAB14 in Toulouse France](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/hector-medium-format-cnc/img/hector_upgraded_photo.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
 *The fab Academy 2017 project of Jakob Nilsson. Can mill into objects much larger than itself*
 
 # Experimental and retired machines
