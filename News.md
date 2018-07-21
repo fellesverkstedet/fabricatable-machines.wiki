@@ -1,3 +1,9 @@
+# [Fab 14 video walkthrough](https://youtu.be/syCI9m8QGj4)
+*July 21st, 2018*
+[![Fab 14 video walkthrough](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/wiki-media/img/fab14still.jpg)](https://youtu.be/syCI9m8QGj4)
+Short video on what the fabricatable machines team did at FAB14, the annual Fab Lab confererence
+
+
 # [The fabricatable machines team is going to FAB14](http://www.fab14.org/)
 *July 9th, 2018*
 
