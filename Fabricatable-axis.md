@@ -75,11 +75,19 @@ Modifications: Rack tooth tip rounded to reduce undercut.
 
 [Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack.f3d)
 
+<details><summary>AIMATION</summary>
+
 ![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
+
+</details>
 
 Vs cycloid
 
+<details><summary>AIMATION</summary>
+
 ![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_rack_n_pinion.gif)
+
+</details>
 
 Both use 40mm effective dia and 8 mm core.
 
@@ -182,7 +190,11 @@ In summary No, the advantages outweigh the drawbacks in the case for micro-stepp
 
 ![Chamfer rail 320mm axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/33back-side.JPG)
 
+<details><summary>AIMATION</summary>
+
 ![Chamfer rail 320mm axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/axis.gif)
+
+</details>
 
 <img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/iso_with_axis_plate.JPG" width="300"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/CAM.JPG" width="300">
 <img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/rack_n_pinion.gif" width="300"><a href="Fusion360 6mm-Axis-with-CAM-Drawing-v1.pdf"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/drawing.JPG" width="300"></a>
