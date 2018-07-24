@@ -190,14 +190,17 @@ In summary No, the advantages outweigh the drawbacks in the case for micro-stepp
 
 ![Chamfer rail 320mm axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/33back-side.JPG)
 
+<img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/iso_with_axis_plate.JPG" width="300"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/CAM.JPG" width="300"><a href="Fusion360 6mm-Axis-with-CAM-Drawing-v1.pdf"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/drawing.JPG" width="300"></a>
+
 <details><summary>AIMATION</summary>
 
 ![Chamfer rail 320mm axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/axis.gif)
 
 </details>
 
-<img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/iso_with_axis_plate.JPG" width="300"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/CAM.JPG" width="300">
-<img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/rack_n_pinion.gif" width="300"><a href="Fusion360 6mm-Axis-with-CAM-Drawing-v1.pdf"><img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/drawing.JPG" width="300"></a>
+<details><summary>AIMATION</summary>
+<img src="https://github.com/fellesverkstedet/fabricatable-machines/raw/master/chamferrail/img/rack_n_pinion.gif" width="300">
+</details>
 
 **Chamfer rail is**
 * A linear actuator with rack & pinion drive system, designed to be CNC-milled.
