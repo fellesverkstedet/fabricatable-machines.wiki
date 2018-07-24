@@ -43,9 +43,11 @@ desk
 ## Videos
 
 [![Video of resulting axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/video1.JPG)](https://photos.app.goo.gl/no1nTS5tZ2nyZMws6)
+
 _Video of resulting axis_
 
 [![Video of the workshop in action](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/video2.JPG)](https://photos.app.goo.gl/R1BaMEmtJE4e58abA)
+
 _Video of the workshop in action_
 
 Read more about the workshops in Toluse and about HOBO-mill [here](http://www.thnordvik.com/touluse)
