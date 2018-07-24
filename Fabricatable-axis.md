@@ -22,11 +22,16 @@ The reasons for this choice are primarily to allow easy 3-axis CNC milling of bo
 
 A cycloid is the curve described by a point on a rolling circle. This curve describes the path of the center of a pinion tooth.
 
+[Cycloid math on Wolfram Alpa](http://mathworld.wolfram.com/Cycloid.html)
+
+<details><summary>AIMATION</summary>
+
 ![Cycloid animation](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Cycloid_f.gif)
 
 _Animation by [Zorgit](https://commons.wikimedia.org/wiki/User:Zorgit)_
 
-[Cycloid math on Wolfram Alpa](http://mathworld.wolfram.com/Cycloid.html)
+</details>
+
 
 ![Cycloid with radius 1 ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_radius_1_with_scale.svg)
 
