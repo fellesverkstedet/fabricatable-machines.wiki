@@ -35,7 +35,7 @@ The participants moved between these activities during the workshop:
 ## Pictures
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop2.JPG)
 
-_A participant proudly showing rack pieces they have made _
+_A participant proudly showing rack pieces they have made_
 
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop1.JPG)
 
