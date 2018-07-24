@@ -23,7 +23,7 @@ In this workshop you will be guided through the process of using online resource
 
 The participants moved between these activities during the workshop:
 * Milling rack pieces on [HECTOR](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hector-medium-format-cnc) a medium sized fabricatable machine which I had brought to the event.
-* Using downloaded [files from github](https://github.com/fellesverkstedet/fabricatablemachines/tree/master/wiki-media/fab14_workshop) to spread out and create "rack pieces" using various machines around the conference lab-space.The machines used were: 3D-printer (PLA), Shaper orgin the cnc-assisted hand router (HDPE), HOBO-mill a large scale fabricatable machine made from OSB (Acrylic), HECTOR (Valchromat) and a laser cutter (Acrylic).
+* Using downloaded [files from github](https://github.com/fellesverkstedet/fabricatablemachines/tree/master/wiki-media/fab14_workshop) to spread out and create "rack pieces" using various machines around the conference lab-space.The machines used were: 3D-printer (PLA), [Shaper orgin](https://shapertools.com/) the cnc-assisted hand router (HDPE), HOBO-mill a large scale fabricatable machine made from OSB (Acrylic), HECTOR (Valchromat) and a laser cutter (Acrylic).
 * Tuning a pre-machined square valchromat rail into a [roller rail](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis#roller-rail) axis plate.
 * The workshop finished with us mounting the axis filled with rack pieces onto the conference booth wall and letting it run back and forth using Gcode we wrote on the spot in notepad. It worked great and was a nice part of the exhibition for the rest of the conference.
 
