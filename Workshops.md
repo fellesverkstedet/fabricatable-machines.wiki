@@ -3,19 +3,38 @@ On this page you find suggestions and files for workshops you can give on fabric
 
 # Linear axis making #
 
-This workshop took place during the fab14 conference in Tolouse 2018. 
+## Summary
 
-[Video of resulting axis](https://photos.app.goo.gl/no1nTS5tZ2nyZMws6)
+This workshop took place during the [fab14 conference in Tolouse 2018](http://fab14.org). Fab14 was a gathering of people from the fab lab network, a global network for training, information sharing and collaboration around "fab labs" or fabrication laboratories This was the pitch text:
 
-[Video from the workshop](https://photos.app.goo.gl/R1BaMEmtJE4e58abA
-)
+"**Fabricatable machines - Practical axis making**
+
+_Learn how to fabricate machine axis using a fabricated machine!_
+
+A fabricatable machine is a computer-controlled fabrication machine that can be made using a standard set of existing computer-controlled machines; with minimal use of speciality parts, processes or skills. The type of machines include CNC-milling, lasercutter, and 3d-printers. 
+
+We want to enable individuals and communities to build their own production machines, to expand their own capabilities. Build more machines to increase production, build cheaper to increase availability, or build specialized machines tailored for specific purposes. 
+
+In this workshop you will be guided through the process of using online resources to design a multi purpose motion axis. You will machine it on a CNC machine that is built on the same principles and be shown how to assemble and tune it."
 
 [Files for the rack pieces and axis](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/wiki-media/fab14_workshop)
 
-![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop1.JPG)
+## Results
+
+The participants moved between these activities during the workshop:
+* Milling rack pieces on [HECTOR](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hector-medium-format-cnc) a medium sized fabricatable machine which I had brought to the event.
+* Using downloaded [files from github](https://github.com/fellesverkstedet/fabricatablemachines/tree/master/wiki-media/fab14_workshop) to spread out and create "rack pieces" using various machines around the conference lab-space.The machines used were: 3D-printer (PLA), Shaper orgin the cnc-assisted hand router (HDPE), HOBO-mill a large scale fabricatable machine made from OSB (Acrylic), HECTOR (Valchromat) and a laser cutter (Acrylic).
+* Tuning a pre-machined square valchromat rail into a [roller rail](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis#roller-rail) axis plate.
+* The workshop finished with us mounting the axis filled with rack pieces onto the conference booth wall and letting it run back and forth using Gcode we wrote on the spot in notepad. It worked great and was a nice part of the exhibition for the rest of the conference.
 
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop2.JPG)
+desk
+![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop1.JPG)
 
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3.JPG)
 
-Rack pieces made with hobo mill, hector, shaper orgin, laser cutter and 3d printer.
+[Video of resulting axis](https://photos.app.goo.gl/no1nTS5tZ2nyZMws6)
+
+[Video from the workshop](https://photos.app.goo.gl/R1BaMEmtJE4e58abA)
+
+Read more about the workshops in Toluse and about HOBO-mill [here](http://www.thnordvik.com/touluse)
