@@ -3,14 +3,13 @@ On this page you find suggestions and files for workshops you can give on fabric
 
 # Linear axis making #
 
-## Summary
 ![Workshop result: collaboration axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3_small.JPG)
 
 This workshop took place during the [fab14 conference in Tolouse 2018](http://fab14.org). Fab14 was a gathering of people from the fab lab network, a global network for training, information sharing and collaboration around "fab labs" or fabrication laboratories. 
 
 The goal of the workshop was to make the participants comfortable using our files to themselves create linear axis on machines they already knew how to operate and to give them a chance to interact with a machine built from such axis.  
 
-**This was the pitch text:**
+## Pitch text
 
 "**Fabricatable machines - Practical axis making**
 
@@ -35,10 +34,16 @@ The participants moved between these activities during the workshop:
 
 ## Pictures
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop2.JPG)
-desk
+
+_A participant proudly showing rack pieces they have made _
+
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop1.JPG)
 
+_Participants tuning the roller axis_
+
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3.JPG)
+
+_All the rack pieces, they made more than could be fitted on the axis! (All pieces worked!)_
 
 ## Videos
 
