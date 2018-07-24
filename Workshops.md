@@ -3,7 +3,7 @@ On this page you find suggestions and files for workshops you can give on fabric
 
 # Linear axis making #
 
-![Workshop result: collaboration axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3_small.JPG)
+[![Workshop result: collaboration axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3_small.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3.JPG)
 
 This workshop took place during the [fab14 conference in Tolouse 2018](http://fab14.org). Fab14 was a gathering of people from the fab lab network, a global network for training, information sharing and collaboration around "fab labs" or fabrication laboratories. 
 
