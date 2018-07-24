@@ -4,8 +4,13 @@ On this page you find suggestions and files for workshops you can give on fabric
 # Linear axis making #
 
 ## Summary
+![Workshop result: collaboration axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3_small.JPG)
 
-This workshop took place during the [fab14 conference in Tolouse 2018](http://fab14.org). Fab14 was a gathering of people from the fab lab network, a global network for training, information sharing and collaboration around "fab labs" or fabrication laboratories This was the pitch text:
+This workshop took place during the [fab14 conference in Tolouse 2018](http://fab14.org). Fab14 was a gathering of people from the fab lab network, a global network for training, information sharing and collaboration around "fab labs" or fabrication laboratories. 
+
+The goal of the workshop was to make the participants comfortable using our files to themselves create linear axis on machines they already knew how to operate and to give them a chance to interact with a machine built from such axis.  
+
+**This was the pitch text:**
 
 "**Fabricatable machines - Practical axis making**
 
@@ -27,14 +32,20 @@ The participants moved between these activities during the workshop:
 * Tuning a pre-machined square valchromat rail into a [roller rail](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis#roller-rail) axis plate.
 * The workshop finished with us mounting the axis filled with rack pieces onto the conference booth wall and letting it run back and forth using Gcode we wrote on the spot in notepad. It worked great and was a nice part of the exhibition for the rest of the conference.
 
+
+## Pictures
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop2.JPG)
 desk
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop1.JPG)
 
 ![workshop](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/workshop3.JPG)
 
-[Video of resulting axis](https://photos.app.goo.gl/no1nTS5tZ2nyZMws6)
+## Videos
 
-[Video from the workshop](https://photos.app.goo.gl/R1BaMEmtJE4e58abA)
+[![Video of resulting axis](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/video1.JPG)](https://photos.app.goo.gl/no1nTS5tZ2nyZMws6)
+_Video of resulting axis_
+
+[![Video of the workshop in action](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/fab14_workshop/video2.JPG)](https://photos.app.goo.gl/R1BaMEmtJE4e58abA)
+_Video of the workshop in action_
 
 Read more about the workshops in Toluse and about HOBO-mill [here](http://www.thnordvik.com/touluse)
