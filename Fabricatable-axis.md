@@ -9,9 +9,12 @@ The rack and pinion geometry is a central part of the fabricatable machines moti
 
 It consists of a small round pinion spur gear mounted on a motor. This pinion gear fits perfectly with the gear teeth of the rack. The motor rotates the pinion and it pushes on the rack teeth and thus creates linear motion. 
 
-![Rack and pinion gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/chamferrail/img/rack_n_pinion.gif)
-
 [Rack and pinion on wikipedia](https://en.wikipedia.org/wiki/Rack_and_pinion)
+
+<details><summary>AIMATION</summary>
+<img src="https://github.com/fellesverkstedet/fabricatable-machines/blob/master/chamferrail/img/rack_n_pinion.gif">
+</details>
+
 ### Cycloid Geometry
 The rack and pinion geometry in the fabricatable machines are so far based on a cycloid curve. 
 
