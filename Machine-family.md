@@ -7,7 +7,7 @@ These machines are recommended for reproduction
 *A large format milling machine. This was first machine we made of equal size as the mother machine!*
 
 ### [Humphrey 2 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
-[![Humphrey2](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/humphrey_V2/in_production.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+[![Humphrey2](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v2/img/in_production.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 *This Humphrey version is extra long, with a "bathtub" in the back for experimental milling.*
 
 ### [Hattori 1 - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hattori-small-format-cnc/README.md)
