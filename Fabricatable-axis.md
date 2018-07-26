@@ -500,4 +500,4 @@ The next step is to make a dust protection system. For this I am developing stan
 
 ![Dust cover and test platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/assembled-cover-test.jpg)
 
-The roller axis and dust cover system has successfully been installed on (Humphrey v2)[https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey-v2]!
+The roller axis and dust cover system has successfully been installed on [Humphrey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey-v2)!
