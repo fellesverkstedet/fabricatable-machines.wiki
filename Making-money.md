@@ -57,4 +57,7 @@ Try to focus on selling a service and experiences, more than a product. Maybe yo
 
 ### Safety and liability!
 *(coming soon)*
+
+Please consider the safety implications of building a machine, where will it be put, who will have access to it, will they use it safely, what will happen if something goes wrong? 
+
 ### Machine rental at public workshops *(Fab Labs, hackerspaces etc.)*
