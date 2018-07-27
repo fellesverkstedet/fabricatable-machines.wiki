@@ -494,10 +494,17 @@ The next step is to make a dust protection system. For this I am developing stan
 
 [Fusion 360 model of viper holder](https://a360.co/2KHZvXn)
 
+[More infor and a full working set of vipers and dust covers for Humprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
+
 ### Pictures
 
 ![Cover apart](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/apart-cover.jpg)
 
 ![Dust cover and test platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/assembled-cover-test.jpg)
 
-The roller axis and dust cover system has successfully been installed on [Humphrey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey-v2)!
+The roller axis and dust cover system has successfully been installed on Humphrey v2! 
+
+[All about Humhprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey-v2)
+
+
+[Just the vipers and dust covers](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
