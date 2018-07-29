@@ -98,7 +98,7 @@ Additional directives that may apply to Humphrey v3 according to the above wizar
 * Indication of energy and other resources by energy-related products by labeling and standard product information (ErP)
 * Ecodesign requirements for energy-related products (ErP) 
 
-####Notes
+#### Notes
 The PDF-documents containing the directives themselves do cost money to access so they can't be shared here but referencing them publicly should not be a problem. 
 
 Alternative to wikipedia [CE marking flowchart](https://www.conformance.co.uk/images/Flow_charts/process-flowchart-corp.jpg) from [here](https://www.conformance.co.uk/ce-marking-for-products/ce-marking-basic-information#what-does-ce-marking-involve)
