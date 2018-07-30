@@ -1,6 +1,7 @@
-### Safety and liability
 
 *In general please consider the safety implications of building a machine regardless if it is a commercial or hobby project. Some basic questions to ask yourself: Where will it be put, who will have access to it, will they use it safely, what will happen if something goes wrong?*
+
+# Commercial machine deliveries
 
 When you deliver a machine or even parts of a machine commercially, you as a seller take on certain safety responsibilities as the product you sell need to fulfill the health, safety, and environmental protection standards that governs that type of product. This is true for all products and can not be easily waved away with an "on your own risk" type of warning. 
 
@@ -10,38 +11,60 @@ Many small business owners are intimidated by the CE-marking process and either 
 
 The drawback about outsourcing the safety-work is that you as a machine developer does not do the risk-evaluations yourself and many easy safety design improvements might not happen since the work is done as a afterthought rather than being part of your development process.
 
-### Open CE initiative! 
+# Open CE initiative! 
 
 Since Fabricatable Machines is a open hardware project this opens up an interesting opportunity to handle the safety evaluations and design considerations publicly instead of treating it as a company secret. I hope that this will allow more people from different perspectives to contribute their views and I also believe that the resulting *"guide through the CE-djungle"* will be help many others since the rules and problems are the same for everyone. I suggest that we document the process of how do design safe machines openly, from a regulation novice perspective.
 
 What is considered "safe enough" to be legal is a moving target an develops as time moves on. So this guide needs to be kept up to date as time moves on.
 
-#### First case - Humphrey v3
+# First case - Humphrey v3
 
 As a first case I suggest we look at [Humphrey v3](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey---large-format-cnc-mill), a large size CNC milling machine sold as a kit to be assembled by untrained volunteers in a makerspace. It uses an AC 220V to 36V 10A DC power supply for all motors and electronics except for the spindle which is powered by a variable frequency drive with 800W AC at 220V . 
 
-[Wikipedia on CE marking](https://en.wikipedia.org/wiki/CE_marking) is a good starting point (how isn't trying to sell us something) and the first step is:
+[Wikipedia on CE marking](https://en.wikipedia.org/wiki/CE_marking)
 
-#### Stage 1: Identify the applicable Directive(s)
+Alternative to wikipedia [CE marking flowchart](https://www.conformance.co.uk/images/Flow_charts/process-flowchart-corp.jpg) from [here](https://www.conformance.co.uk/ce-marking-for-products/ce-marking-basic-information#what-does-ce-marking-involve)
+
+## Stage 1: Identify the applicable Directive(s)
 
 [List of the directives](https://en.wikipedia.org/wiki/List_of_European_Union_directives)
+[Find which directive that applies - Wizard](https://www.marcado-ce.com/en/what-directive-apply-to-my-product.html)
 
-Directives that apply to Humphrey v3
+Directives that seems to apply to Humphrey v3 when completed
 
 * [EU Machine directive](https://ec.europa.eu/growth/sectors/mechanical-engineering/machinery_en) This will be the big one.
 * [Low voltage directive](https://en.wikipedia.org/wiki/Low_Voltage_Directive) Covers products using between 50-1000V AC and between 75-1500 DC. The power supply, VFD and spindle are inside those ranges.
 * [Energy-Related Products (ErP) Directive](https://www.tuv-sud.com/activity/product-certification/ce-marking/energy-related-products-erp-directive) It uses electricity. Duh.
+* Electromagnetic Compatibility (EMC) The spindle and VFD creates significant electromagnetic noise
+* Restriction of Hazardous Substances in electrical and household appliances (ROHS) This is most known for restricting lead in electronics components.
+
+Many of the relevant directives has to do with components that is bought pre-fabricated and might already be CE-marked. So as long as those components are used inside their approved safe boundaries they should not cause big problems to our safety-approval. However it is necessary to investigate this.
+
+## Stage 2: Identify the applicable requirements of the Directive(s)
+
+### The Machine Directive 2006/42/EC
+
+[Offical homepage](https://ec.europa.eu/growth/sectors/mechanical-engineering/machinery_en)
+[Full text Machine Directive 2006/42/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0042)
+[400+ page guide to the Machine directive](http://ec.europa.eu/docsroom/documents/24722)
+
+#### Points of extra interest or application
+
+* Humphrey is clearly classified as "machinery" according to article 1(a) and 2(a).
+
+#### Special case regarding selling parts to build a machine
+
+If someone where to sell only the mechanical parts to build Humphrey and not the electronics, then only the machine directive seems to apply. And there are special rules about responsibility in the Machine directive which apply when someone is selling parts to build a complete machine from. This is due to that the seller will not be able to do the final safety-work. 
+
+Read more about a [Declaration of Incorporation](https://www.conformance.co.uk/kbclook/pdf/36.pdf)
+
+[An example of such a declaration](https://www.afag.com/fileadmin/user_upload/afag/Produkte/ZTK/PDF-Files/Flipband_200-300_Declaration_of_Incorporation.pdf)
+
+However it is still worthwhile to look at all the relevant directives for the complete product since the intent of this initiative is that it should be easy to build a safe complete machine and not just to try to push the responsibility on someone else.
 
 
-[Find which directive that applies - Wizard](https://www.marcado-ce.com/en/what-directive-apply-to-my-product.html)
 
-Additional directives that may apply to Humphrey v3 according to the above wizard:
-* Electromagnetic Compatibility (EMC)
-* Restriction of Hazardous Substances in electrical and household appliances (ROHS)
-* Indication of energy and other resources by energy-related products by labeling and standard product information (ErP)
-* Ecodesign requirements for energy-related products (ErP) 
+# Notes
 
-#### Notes
-The PDF-documents containing the directives themselves do cost money to access so they can't be shared here but referencing them publicly should not be a problem. 
+When performing risk analysis, remember to consider the machine in all stages: Being assembled, running, during service and during decommission. 
 
-Alternative to wikipedia [CE marking flowchart](https://www.conformance.co.uk/images/Flow_charts/process-flowchart-corp.jpg) from [here](https://www.conformance.co.uk/ce-marking-for-products/ce-marking-basic-information#what-does-ce-marking-involve)
