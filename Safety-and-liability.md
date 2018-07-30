@@ -48,9 +48,29 @@ Many of the relevant directives has to do with components that is bought pre-fab
 [Full text Machine Directive 2006/42/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0042)
 [400+ page guide to the Machine directive](http://ec.europa.eu/docsroom/documents/24722)
 
-#### Points of extra interest or application
+#### Requirements for Humphrey
 
 * Humphrey is clearly classified as "machinery" according to article 1(a) and 2(a).
+* Humphrey is NOT in the ANNEX IV list (circular saws and other extra dangerous machines) and can therefore (according to article 12) be assessed by the manufacturers internal checks (according to Annex VIII), meaning that no third party certification is required. 
+* Annex VIII requires the manufacturer to draw up a technical file (according to Annex VII, part A) and make sure to follow it when making the machine. 
+* ANNEX VII A describes what documentation we need to compile to proves how Humphrey complies with the directive. It is all sensible things that we would like to compile and document publicly anyway.
+
+### How to proceed
+
+* The next step is to read through the directive text and tag to paragraphs that are relevant to Humphrey. This sounds worse than it is, the text can probably be read through in a few hours. 
+* The result should be compiled to a list of a list of **"the essential health and safety requirements which apply to the machinery"**
+* Do an iterative risk assessment and risk reduction and document it (use ANNEX I 1 as a guide). 
+
+We also need to:
+
+* Write instructions for assembly, use, service and decommission.
+* Perform tests to verify our theorizing and find missed safety risks
+
+### Risk assessment
+
+There are probably hundreds of ready procedures to follow when doing a risk assessment of a manchine, perhaps we can find an open one to use?
+
+When performing risk analysis, remember to consider the machine in all stages: Being assembled, running, during service and during decommission. It can also be useful to look closer on different parts of the machine and different usage scenarios to find hidden risks.
 
 #### Special case regarding selling parts to build a machine
 
@@ -61,10 +81,4 @@ Read more about a [Declaration of Incorporation](https://www.conformance.co.uk/k
 [An example of such a declaration](https://www.afag.com/fileadmin/user_upload/afag/Produkte/ZTK/PDF-Files/Flipband_200-300_Declaration_of_Incorporation.pdf)
 
 However it is still worthwhile to look at all the relevant directives for the complete product since the intent of this initiative is that it should be easy to build a safe complete machine and not just to try to push the responsibility on someone else.
-
-
-
-# Notes
-
-When performing risk analysis, remember to consider the machine in all stages: Being assembled, running, during service and during decommission. 
 
