@@ -1,15 +1,15 @@
 *(please help expand this page)*
 
-Notes from Jens:
-Plasma
-CNC pcb
+Machines to be made fall 2018 by Fellesverktedet
+* Plasma cutter
+* Very precise PCB milling machine
 
-The classics. Complete fab capability
+Current goal
+* High quality linear and rotary motion
+* The classics. Complete fab capability with self replicating machines
 
-Material making and Recycling
-
-Multiprosess. Printing cnc bed and custom vacuum
-
-Social vs autonomous. Completely automated manufacturing system
-
-Low effort custom machine making
+Future goals
+* Machines local material making and recycling
+* Multiprocess. 3D printing CNC bed and custom vacuum. Easy ways to combine multiple toolhead types, also in daily use
+* Social vs autonomous. Completely automated manufacturing system
+* Low effort custom machine making
