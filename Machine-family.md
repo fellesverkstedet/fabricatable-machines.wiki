@@ -87,7 +87,8 @@ coming soon
 *A modular system for mega scale fabrication. Currently in sketching phase*
 
 
-*formating ready made for copy and paste*
+
+*formating ready made for copy and paste so we can add new content a little faster*
 ### []()
 [![]()]()
 **
