@@ -1,3 +1,8 @@
+# [Hobo from FAB14 is now documented](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+*August 2nd, 2018*
+[![hobo](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+Files, pictures and design wins&fails summary [here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+
 # [Fab 14 video walkthrough](https://youtu.be/syCI9m8QGj4)
 *July 21st, 2018*
 [![Fab 14 video walkthrough](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/wiki-media/img/fab14still.jpg)](https://youtu.be/syCI9m8QGj4)
@@ -369,3 +374,9 @@ To develop a complete inventory of fabricatable machines is a goal of the [Fabla
 The [Reprap](http://reprap.org/) aims to build self-replicating machines, where each individual machine can make itself.
 Mostly focused on FDM 3d-printers.
 
+
+*formating ready made for copy and paste so we can add new content a little faster*
+# []()
+*date*
+[![]()]()
+text
