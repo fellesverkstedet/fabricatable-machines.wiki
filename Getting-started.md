@@ -1,4 +1,4 @@
-*(please help improve this page)*
+*(please help expand this page)*
 
 So you want to fab your own machine? Awesome!
 
