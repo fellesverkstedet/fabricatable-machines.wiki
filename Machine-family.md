@@ -32,6 +32,11 @@ These machines are recommended for reproduction
 
 # Experimental and retired machines
 Good to study to learn what went wrong, or to help improve.
+
+### [Hobo - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+[![Hobo on car](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+*A gantry based machine with inline skatewheels in v-groves. The wooden construction was a success, but the inline skatewheels where not rigid enough*
+
 ### [Experimental machine by Fab Lab Digicsope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 [![digiscope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/files/Adricen/img/P1070182.JPG)](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 *Multiple purpose machine by Fab Academy students at Fab Lab Digiscope*
@@ -75,7 +80,12 @@ coming soon
 
 ### [Hulti - parallel processing 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
 [![hulti](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hulti-multiheaded-3d-printer/img/CAD/cad11_system3.png)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
-**
+*A multiheaded 3D printer currently in development by Frikk Fossdal*
+
+### [Hymir - mega format CNC mill and 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hymir-mega-format-cnc)
+[![Hymir](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hymir-mega-format-cnc/img/5axis3Dpinter-20m3-workarea.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hymir-mega-format-cnc)
+*A modular system for mega scale fabrication. Currently in sketching phase*
+
 
 *formating ready made for copy and paste*
 ### []()
