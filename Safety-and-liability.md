@@ -72,6 +72,9 @@ There are probably hundreds of ready procedures to follow when doing a risk asse
 
 When performing risk analysis, remember to consider the machine in all stages: Being assembled, running, during service and during decommission. It can also be useful to look closer on different parts of the machine and different usage scenarios to find hidden risks.
 
+Potential procedures
+* [ISO 12100:2010 Safety of machinery -- General principles for design -- Risk assessment and risk reduction](https://www.iso.org/standard/51528.html)
+
 #### Special case regarding selling parts to build a machine
 
 If someone where to sell only the mechanical parts to build Humphrey and not the electronics, then only the machine directive seems to apply. And there are special rules about responsibility in the Machine directive which apply when someone is selling parts to build a complete machine from. This is due to that the seller will not be able to do the final safety-work. 
