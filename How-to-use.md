@@ -113,7 +113,7 @@ Vcarve has a very nice makerspace license scheme that you can apply for [here](h
 - Hit **OK**
 
 ### Creating a toolpaths with V-Carve
-- Vectric has good tutorials on creating toolpaths with V-Carve [here](http://support.vectric.com/tutorials/V9/?software=3&category=1&order=1). There are also regular courses in V-Carve at [bitraf](https://www.meetup.com/bitraf/events/).
+- Vectric has good tutorials on creating toolpaths with V-Carve. A very good place to start is the [*Avalon Nameplate* video tutorial](http://support.vectric.com/tutorials/V9/selectedvideo.php?video_id=2)
 - On Humphrey we always work with X and Y zero at the bottom left corner off the bed. The white canvas in V-Carve is the same size as Hattoris bed *(1220mm x 2440mm)*. Use the canvas and measurement tape to place the parts in the correct position in V-Carve.
 - There is a [Vcarve tool library](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/settings/Humphrey-Vcave_wood_settings.tool) with recommended bit settings for humphrey. (You can open these in Vcarve and copy the settings to other programs.)
 - When cutting out parts you should add 0.5mm extra cut depth. *(no need for more than 0.5mm because the autohoming is very precise)*
