@@ -83,3 +83,87 @@ Hattori1 is currently available for public use at bitraf hackerspace in Oslo, No
 - Source files and instructions [here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc)
 
 
+
+# [Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc)
+
+### Preparing the machine
+- Check that the spindle can spin freely
+- Exit and close the safety door!
+- Load and run the spindle warmup routine [gcode file](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v2/Settings_backup/spindle_warmup_rutine.gcode) to make the spindle last longer.
+- Make sure the machine is off by pressing the **red off button** on the left side of the machine
+- Insert your bit in the spindle 
+- Vacuum clean the machine if dusty
+- Drill a hole in each corner of you material and mount it on the bed with screws
+- Exit and close the safety door!
+- Turn on and connect to the machine 
+- Start the [Universal G-code sender](https://winder.github.io/ugs_website/)
+- Press the connect icon in top of the screen
+
+## Vcarve Pro - CAM software
+
+Vcarve has a very nice makerspace license scheme that you can apply for [here](https://www.vectric.com/products/makerspaceedition/how-does-it-work.html). 
+
+### Setting up a job in V-Carve
+- Start V-Carve
+- Create a new file
+- Set the X and Y job dimensions to the size of Hattoris bed. Width: **1220mm** Height: **2440mm**
+- Set the the material thickness to the thickness of the material you are cutting
+- Set Z zero to **below** your material
+- Set XY datum position to bottom left
+- Hit **OK**
+
+### Creating a toolpaths with V-Carve
+- Vectric has good tutorials on creating toolpaths with V-Carve [here](http://support.vectric.com/tutorials/V9/?software=3&category=1&order=1). There are also regular courses in V-Carve at [bitraf](https://www.meetup.com/bitraf/events/).
+- On Humphrey we always work with X and Y zero at the bottom left corner off the bed. The white canvas in V-Carve is the same size as Hattoris bed *(1220mm x 2440mm)*. Use the canvas and measurement tape to place the parts in the correct position in V-Carve.
+- There is a [Vcarve tool library](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/settings/Humphrey-Vcave_wood_settings.tool) with recommended bit settings for humphrey. (You can open these in Vcarve and copy the settings to other programs.)
+- When cutting out parts you should add 0.5mm extra cut depth. *(no need for more than 0.5mm because the autohoming is very precise)*
+
+### Exporting toolpaths from V-Carve
+- Double check that you have entered the correct material thickness in the job setup
+- Click the floppy disk icon to enter the toolpath export menu *(on the right hand panel)*
+- Make sure the grbl mm post processor is selected from the drop down menu (or even better, make a custom one for your machine. [Here is an example](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v2/Settings_backup/Grbl_mm_with_autoprobe_vcarve_postprocessor.pp)) 
+- Hit the **Save toolpath(s)** button and save the job in your personal folder (dropbox is recommended for this).
+
+## Fusion 360 - CAM software
+
+Fusion 360 is 10x times more complicated than Vcarve but has a few advantages, especially when milling metals. 
+
+Some recommendations, not a complete guide: 
+
+* Position your models with z-up resting on top of the x-y zero plane, this makes it less complex to set up and keep track of your coordinate system.
+* Always 3d model your stock and add it to the CAM setup or most fusion CAM tools will not work.
+* [Some good fusion CAM links from Bitraf in Oslo, Norway - in Norwegian.](https://bitraf.no/wiki/Fusion_360)
+* The [dogbone addin](https://github.com/caseycrogers/Dogbone) is a life saver.
+* [CAM tutorial](https://www.youtube.com/watch?v=VZU_Jpyyc5M)
+
+### Running your job
+
+- Make sure: Your bit is in the machine, your stock is mounted, the spindle has been warmed up, the safety door is closed, the machine is powered and you are connected?
+- In Universal Gcode Sender click the **browse** button in the top right corner the screen
+- Open the homeing procedure file and run it.
+- Navigate to your .gcode file and select it
+- Have a look at the preview on the screen to verify that you have loaded the correct job
+- Double check that the bit and material thickness settings match what is in the machine
+- Press the magic **green play button** in the top right corner off the screen.
+
+### Safety
+- Never leave the machine while it is running! Really.
+- Never open the safety door while the machine is powered
+- Don't hesitate to hit the red emergency button if something goes wrong *(it wont harm the machine to hit the e-stop)*
+- You can both pause and stop a job from the interface
+- Always make sure the machine is unpowered when changing bits
+
+### When you are done
+- Vacuum clean the machine thoroughly
+- Remove your material from the bed and your bit from the spindle
+- If you break a screw, remove it eminently or someone else will break a bit on it and possibly cause a fire.
+
+### Classic mistakes and troubleshooting
+- You forgot to turn on the machine before starting a job *(the control software goes in alarm mode, disconnect and connect again for a fresh start)*
+- You specified the wrong material thickness in the v-carve job setup
+- You use the wrong post processor when exporting a job
+- You used the wrong milling bit or settings
+- The [Issues forum](https://github.com/fellesverkstedet/fabricatable-machines/issues) of this repo is good place to get help and suggest improvements
+
+
+
