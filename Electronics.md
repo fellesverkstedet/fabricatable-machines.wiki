@@ -12,10 +12,10 @@ or fabricate your own
 
 ## OctoPrint with Grbl Plug-In
 ### Required Materials
-*Raspberry Pi
-*Raspberry Pi Wifi Adapter (only needed if you are **not** using a Raspberry Pi 3 with a built-in WiFi module)
-*Power cord for Raspberry Pi
-*Control Board
+* Raspberry Pi
+* Raspberry Pi Wifi Adapter (only needed if you are **not** using a Raspberry Pi 3 with a built-in WiFi module)
+* Power cord for Raspberry Pi
+* Control Board
 
 
 
