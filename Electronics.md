@@ -29,13 +29,9 @@ or fabricate your own
 ### Grbl Plugin
 * Download plugin on OctoPrint. To do this go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl support" and download.
 * You now need to change some settings for the Grbl plugin to work.
-
-..* "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Set "Send a checksum with the command" to 
- "Never" PICTURE
-
-..* "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Scroll down to "Protocol fine tuning" -> Expand "Advanced options" -> Set "Hello command" to "M5" PICTURE
-
-..* "Settings" -> "Serial Connection" -> "Behavior" -> "Error handling" -> Set "What to do on a firmware error (Error: or !!)" to "Ignore" PICTURE
+  * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Set "Send a checksum with the command" to "Never" PICTURE
+  * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Scroll down to "Protocol fine tuning" -> Expand "Advanced options" -> Set "Hello command" to "M5" PICTURE
+  * "Settings" -> "Serial Connection" -> "Behavior" -> "Error handling" -> Set "What to do on a firmware error (Error: or !!)" to "Ignore" PICTURE
 
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
