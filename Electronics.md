@@ -18,7 +18,7 @@ or fabricate your own
 * Control Board
 
 ### What To Do
-* There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [website](https://octoprint.org/download/), a portion of these instructions paraphrase this tutorial. 
+There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [website](https://octoprint.org/download/), a portion of these instructions paraphrase this tutorial. 
 * The first step is to download the latest version of OctoPi from the [link](https://octoprint.org/download/) given above. PICTURE
 * Unzip the file and install the contained *.img* file to an SD card. Alternatively, use a flashing program like [Etcher](https://etcher.io/). PICTURE
 * Configure your WiFi connection by editing *octopi-wpa-supplicant.txt* (DO WHAT TO IT WITH SCREENSHOTS). The file can be found on the root of the flashed card. **NOTE** it is important not to use WordPad (Windows) or TextEdit (MacOS X) when editing the file because they can mangle formatting. PICTURE
