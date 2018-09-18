@@ -27,7 +27,8 @@ or fabricate your own
 * You can now access the Pi through *http://octopi.local*.
 
 ### Grbl Plugin
-* Download plugin on OctoPrint. To do this go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl support" and download.
+* Download plugin on OctoPrint. 
+  *Go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl support" and download.
 * You now need to change some settings for the Grbl plugin to work.
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Set "Send a checksum with the command" to "Never" PICTURE
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Scroll down to "Protocol fine tuning" -> Expand "Advanced options" -> Set "Hello command" to "M5" PICTURE
