@@ -22,9 +22,8 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 * The first step is to download the latest version of OctoPi from the [link](https://octoprint.org/download/) given above. PICTURE
 
 * Unzip the file and install the contained *.img* file to an SD card. Alternatively, use a flashing program like [Etcher](https://etcher.io/). PICTURE
-* Configure your WiFi connection by editing *octopi-wpa-supplicant.txt* (DO WHAT TO IT WITH SCREENSHOTS). The file can be found on the root of the flashed card. **NOTE** it is important not to use WordPad (Windows) or TextEdit (MacOS X) when editing the file because they can mangle formatting. PICTURE
+* Configure your WiFi connection by editing *octopi-wpa-supplicant.txt* (DO WHAT TO IT WITH SCREENSHOTS). The file can be found on the root of the flashed card. **NOTE:** it is important **not** to use WordPad (Windows) or TextEdit (MacOS X) when editing the file because they can mangle formatting. PICTURE
 * Plug in the Pi's power cord.
-* Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi). The default username is "pi" and the default password is "raspberry". It is recommended that you change the password using the *passwd* command. PICTURE
 * You can now access the Pi through *http://octopi.local*.
 
 ### [Grbl Plugin](https://plugins.octoprint.org/plugins/octoprint-grbl-plugin/)
@@ -38,7 +37,11 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
 * Hook Raspberry Pi up to the network using an ethernet cable.
-* Enable SSH?
+* Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi).
+  * Enter "ssh pi@octopi.local" into your terminal window. PICTURE
+  * The default username is "pi" and the default password is "raspberry". 
+  * **NOTE:** It is recommended that you change the password using the *passwd* command. PICTURE
+* Enable SSH, webcam, expand memory?
 * SSH into Pi, check network, change wifi settings
 
 https://www.raspberrypi.org/documentation/remote-access/ssh/
