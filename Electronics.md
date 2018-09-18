@@ -10,7 +10,7 @@ or fabricate your own
 
 ### [Fab your own grbl controller](https://github.com/satshakit/satshakit)
 
-## OctoPrint with Grbl Plug-In
+## OctoPrint with Grbl Plug-In (...in progress...)
 ### Required Materials
 * Raspberry Pi
 * Raspberry Pi Wifi Adapter (only needed if you are **not** using a Raspberry Pi 3 with a built-in WiFi module)
@@ -37,5 +37,3 @@ or fabricate your own
 * SSH into Pi, check network, change wifi settings
 
 https://www.raspberrypi.org/documentation/remote-access/ssh/
-
-in progress...
