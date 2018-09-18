@@ -21,6 +21,8 @@ or fabricate your own
 * There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [website](https://octoprint.org/download/). The first step is to download the latest version of OctoPi from said link.
 * Unzip the file and install the contained .img file to an SD card. Alternatively, use a flashing program like [Etcher](https://etcher.io/).
 
-
+### Troubleshooting WiFi
+* Hook Raspberry Pi up to the network using an ethernet cable.
+* SSH into Pi, check network, change wifi settings
 
 in progress...
