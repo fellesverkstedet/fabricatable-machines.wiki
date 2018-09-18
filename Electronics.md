@@ -35,6 +35,8 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Scroll down to "Protocol fine tuning" -> Expand "Advanced options" -> Set "Hello command" to "M5" PICTURE
   * "Settings" -> "Serial Connection" -> "Behavior" -> "Error handling" -> Set "What to do on a firmware error (Error: or !!)" to "Ignore" PICTURE
 
+### Setting up webcam
+
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
 * Hook Raspberry Pi up to the network using an ethernet cable.
