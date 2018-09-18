@@ -17,6 +17,10 @@ or fabricate your own
 * Power cord for Raspberry Pi
 * Control Board
 
+### What To Do
+* There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [website](https://octoprint.org/download/). The first step is to download the latest version of OctoPi from said link.
+* Unzip the file and install the contained .img file to an SD card. Alternatively, use a flashing program like [Etcher](https://etcher.io/).
+
 
 
 in progress...
