@@ -23,7 +23,7 @@ or fabricate your own
 * Unzip the file and install the contained *.img* file to an SD card. Alternatively, use a flashing program like [Etcher](https://etcher.io/).
 * Configure your WiFi connection by editing *octopi-wpa-supplicant.txt* (DO WHAT TO IT WITH SCREENSHOTS). The file can be found on the root of the flashed card. **NOTE** it is important not to use WordPad (Windows) or TextEdit (MacOS X) when editing the file because they can mangle formatting.
 * Plug in the Pi's power cord.
-* Log into the Pi via SSH (HOW TO SSH). The default username is "pi" and the default password is "raspberry". It is recommended that you change the password using the *passwd* command.
+* Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi). The default username is "pi" and the default password is "raspberry". It is recommended that you change the password using the *passwd* command.
 * You can now access the Pi through *http://octopi.local*.
 
 ### Grbl Plugin
@@ -33,6 +33,9 @@ or fabricate your own
 
 ### Troubleshooting WiFi
 * Hook Raspberry Pi up to the network using an ethernet cable.
+* Enable SSH
 * SSH into Pi, check network, change wifi settings
+
+https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 in progress...
