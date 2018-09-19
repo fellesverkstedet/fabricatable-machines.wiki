@@ -99,6 +99,9 @@ Cycloid
 
 ![Cycloid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_both_position.JPG)
 
+
+[Cycloid DXF of rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/40_circ_8_teeth_pinion_and_cycloid_rack.dxf)
+
 ## Pinion size and maximum rack pushing force
 The size of the effective circumference of the pinion translates into the maximum pushing force it can develop from the torque it is rotated with. A large pinion will give a small force and vice versa.
 
