@@ -52,4 +52,5 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
 * Enable SSH, webcam, expand memory?
 
 *sudo halt* to shutdown Pi
+
 https://www.raspberrypi.org/documentation/remote-access/ssh/
