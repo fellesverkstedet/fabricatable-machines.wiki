@@ -2,7 +2,7 @@ The fabricatable machines project is developed by an informal and globally distr
 
 - [Jens Dyvik](http://www.dyvikdesign.com/site/) - head of R&D at [Fellesverkstedet](https://www.fellesverkstedet.no/)
 - [Jon Nordby](https://github.com/jonnor) - freelance software developer
-- [Jakob Nilsson](http://archive.fabacademy.org/archives/2017/fablabverket/students/100/) - freelance engineer and fabber
+- [Jakob Nilsson](https://norlinkmakes.com/) - freelance engineer and fabber
 - [Torbjørn Nordvik Helgesen](http://www.thnordvik.com/) - freelance fabber and teacher at Kuben VGS
 - [Alex Schaub](http://www.fabguru.com/) - freelance fab guru
 - [Frikk Fossdal](http://studiofres.com/) - PhD candidate at Western Norway University of Applied Sciences and freelance fabber
