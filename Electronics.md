@@ -51,4 +51,5 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
   * **NOTE:** It is recommended that you change the password using the *passwd* command. PICTURE
 * Enable SSH, webcam, expand memory?
 
+*sudo halt* to shutdown Pi
 https://www.raspberrypi.org/documentation/remote-access/ssh/
