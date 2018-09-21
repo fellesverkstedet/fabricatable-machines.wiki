@@ -41,6 +41,7 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
 * Hook Raspberry Pi up to the network using an ethernet cable.
 * SSH into Pi, check network, change wifi settings
+* https://www.makeuseof.com/tag/setup-wi-fi-bluetooth-raspberry-pi-3/
 
 ### SSH into Pi
 * Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi).
