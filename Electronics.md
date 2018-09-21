@@ -42,6 +42,7 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
 * Hook Raspberry Pi up to the network using an ethernet cable.
 * SSH into Pi, check network, change wifi settings
 * https://www.makeuseof.com/tag/setup-wi-fi-bluetooth-raspberry-pi-3/
+* http://www.circuitbasics.com/how-to-set-up-wifi-on-the-raspberry-pi-3/
 
 ### SSH into Pi
 * Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi).
