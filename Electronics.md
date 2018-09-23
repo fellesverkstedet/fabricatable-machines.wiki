@@ -51,6 +51,7 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
   * Enter "ssh pi@octopi.local" into your terminal window. PICTURE
   * The default username is "pi" and the default password is "raspberry". 
   * **NOTE:** It is recommended that you change the password using the *passwd* command. PICTURE
+  * Also can change password with *sudo raspi-config*.
 
 *sudo halt* to shutdown Pi
 
