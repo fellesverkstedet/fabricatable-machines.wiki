@@ -40,16 +40,17 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
 * Hook Raspberry Pi up to the network using an ethernet cable.
-* SSH into Pi, check network, change wifi settings
+* SSH into Pi
+* check network MORE
+* change wifi settings MORE
 * https://www.makeuseof.com/tag/setup-wi-fi-bluetooth-raspberry-pi-3/
 * http://www.circuitbasics.com/how-to-set-up-wifi-on-the-raspberry-pi-3/
 
 ### SSH into Pi
-* Log into the Pi via SSH (HOW TO SSH, is this even possible before enabling it on Pi).
+* Log into the Pi via SSH.
   * Enter "ssh pi@octopi.local" into your terminal window. PICTURE
   * The default username is "pi" and the default password is "raspberry". 
   * **NOTE:** It is recommended that you change the password using the *passwd* command. PICTURE
-* Enable SSH, webcam, expand memory?
 
 *sudo halt* to shutdown Pi
 
