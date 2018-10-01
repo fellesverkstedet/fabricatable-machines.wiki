@@ -2,6 +2,11 @@ Here is a complete overview of all the machines made with the fabricatable machi
 
 # Refined machines
 These machines are recommended for reproduction
+### [Hedy - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
+[![Hedy 1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hedy-pcb-cnc/img/with_case_on_stage.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
+
+*A small format (100x180mm) milling machine dedicated to milling circuit boards for rapid and easy fabrication of electronics! It was custom made as a trophy for Oslo Innovation Award 2018*
+
 ### [Humphrey 1 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 [![Humphrey1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/01humphrey-first-cuts.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 *A large format milling machine. This was first machine we made of equal size as the mother machine!*
