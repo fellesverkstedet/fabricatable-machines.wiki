@@ -30,7 +30,7 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 
 ### [Grbl Plugin](https://plugins.octoprint.org/plugins/octoprint-grbl-plugin/)
 * Download plugin on OctoPrint. 
-  * Go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl support" and download.
+  * Go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl" and download. (*You might need to press the settings icon and select "Refresh list from Repository" in order to be able to search*)
 * You now need to change some settings for the Grbl plugin to work.
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Set "Send a checksum with the command" to "Never" PICTURE
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Scroll down to "Protocol fine tuning" -> Expand "Advanced options" -> Set "Hello command" to "M5" PICTURE
