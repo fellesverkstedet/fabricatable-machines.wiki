@@ -28,7 +28,7 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 ![Etcher](https://github.com/leomcelroy/fabricatable-machines/blob/master/wiki-media/electronics/Screen%20Shot%202018-10-18%20at%203.50.47%20PM.png)
 
 * Configure your WiFi connection by editing *octopi-wpa-supplicant.txt*. The file can be found on the root of the flashed card. **NOTE:** it is important **not** to use WordPad (Windows) or TextEdit (MacOS X) when editing the file because they can mangle formatting.
-  * Enter wifi network
+  * Enter WiFi network
   * Change country
 
 ![supplicant]()
@@ -41,6 +41,9 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 ### [Grbl Plugin](https://plugins.octoprint.org/plugins/octoprint-grbl-plugin/)
 * Download plugin on OctoPrint. 
   * Go to *http://octopi.local* -> "Settings" -> "Plugin Manager" (located on left sidebar) -> "Get More" -> search for "Grbl" and download. (*You might need to press the settings icon and select "Refresh list from Repository" in order to be able to search*)
+
+![getMore](https://github.com/leomcelroy/fabricatable-machines/blob/master/wiki-media/electronics/Screen%20Shot%202018-09-18%20at%202.15.50%20PM.png)
+
 * You now need to change some settings for the Grbl plugin to work.
   * "Settings" -> "Serial Connection" -> "Firmware & protocol" -> Set "Send a checksum with the command" to "Never"
 
@@ -71,7 +74,7 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
   * The default username is "pi" and the default password is "raspberry". 
   * **NOTE:** It is recommended that you change the password using the *passwd* command. PICTURE
   * Also can change password with *sudo raspi-config*.
-*https://www.raspberrypi.org/documentation/remote-access/ssh/
+* https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 ### Other Useful Commands
 *sudo halt* to shutdown Pi
