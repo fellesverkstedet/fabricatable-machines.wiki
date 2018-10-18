@@ -57,16 +57,15 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
 
 ![ignore](https://github.com/leomcelroy/fabricatable-machines/blob/master/wiki-media/electronics/Screen%20Shot%202018-09-18%20at%202.14.25%20PM.png)
 
-### Setting up webcam (more)
-
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
 * Hook Raspberry Pi up to the network using an ethernet cable.
 * SSH into Pi
 * Check network
-* Change wifi settings
-* https://www.makeuseof.com/tag/setup-wi-fi-bluetooth-raspberry-pi-3/
-* http://www.circuitbasics.com/how-to-set-up-wifi-on-the-raspberry-pi-3/
+* Change WiFi settings
+* Useful Links
+  * https://www.makeuseof.com/tag/setup-wi-fi-bluetooth-raspberry-pi-3/
+  * http://www.circuitbasics.com/how-to-set-up-wifi-on-the-raspberry-pi-3/
 
 ### SSH into Pi
 * Log into the Pi via SSH.
@@ -75,6 +74,8 @@ You may encounter some issues connecting to the WiFi network. I recommend troubl
   * **NOTE:** It is recommended that you change the password using the *passwd* command.
   * Also can change password with *sudo raspi-config*.
 * https://www.raspberrypi.org/documentation/remote-access/ssh/
+
+### Setting up webcam (..more..)
 
 ### Other Useful Commands
 *sudo halt* to shutdown Pi
