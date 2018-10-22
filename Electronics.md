@@ -1,14 +1,11 @@
 *(please help improve this page)*
 
-zhe brains!
+### Controll electronics
+- [Our very own GRBL shield](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hrbl-shield/README.md) for fabricatable machines
 
-### [Grbl on arduino](https://github.com/gnea/grbl/wiki)
-
-### [Redeem on beaglebone black](https://replicape.github.io/)
-
-or fabricate your own
-
-### [Fab your own grbl controller](https://github.com/satshakit/satshakit)
+### Control firmware
+- [Grbl on arduino](https://github.com/gnea/grbl/wiki)
+- [Redeem on beaglebone black](https://replicape.github.io/)
 
 ## OctoPrint with Grbl Plug-In (...in progress...)
 ### Required Materials
@@ -56,6 +53,10 @@ There is a brief and good tutorial on how to setup OctoPi on the OctoPrint [webs
   * "Settings" -> "Serial Connection" -> "Behavior" -> "Error handling" -> Set "What to do on a firmware error (Error: or !!)" to "Ignore"
 
 ![ignore](https://github.com/leomcelroy/fabricatable-machines/blob/master/wiki-media/electronics/Screen%20Shot%202018-09-18%20at%202.14.25%20PM.png)
+
+### Other octoprint plugins we recommend
+- [Autoselect uploaded files](https://plugins.octoprint.org/plugins/autoselect/)
+- [Dark theme](https://plugins.octoprint.org/plugins/themeify/)
 
 ### Troubleshooting WiFi
 You may encounter some issues connecting to the WiFi network. I recommend troubleshooting by booting the Pi while connected to the network through an ethernet cable.
