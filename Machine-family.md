@@ -15,6 +15,10 @@ These machines are recommended for reproduction
 [![Humphrey2](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v2/img/in_production.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 *This Humphrey version is extra long, with a "bathtub" in the back for experimental milling.*
 
+### [Humphrey 3 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
+[![Humphrey3](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v3/img/installation/posing_with_assembled_machine.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
+*This Humphrey was comissioned and build by the members of Makerspace in Brumunddal*
+
 ### [Hattori 1 - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hattori-small-format-cnc/README.md)
 [![Hattori1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori_CNCmill_version.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc/README.md)
 *Small format CNC mill, fast and furious*
