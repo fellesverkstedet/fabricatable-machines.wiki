@@ -124,7 +124,7 @@ Vcarve has a very nice makerspace license scheme that you can apply for [here](h
 - Make sure the grbl mm post processor is selected from the drop down menu (or even better, make a custom one for your machine. [Here is an example](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v2/Settings_backup/Grbl_mm_with_autoprobe_vcarve_postprocessor.pp)) 
 - Hit the **Save toolpath(s)** button and save the job in your personal folder (dropbox is recommended for this).
 
-### Running your job
+### Running your job in UGS
 
 - Make sure: Your bit is in the machine, your stock is mounted, the spindle has been warmed up, the safety door is closed, the machine is powered and you are connected?
 - In Universal Gcode Sender click the **browse** button in the top right corner the screen
@@ -135,6 +135,7 @@ Vcarve has a very nice makerspace license scheme that you can apply for [here](h
 - Press the magic **green play button** in the top right corner off the screen.
 
 ### Safety
+- Always make sure to have a fire extinguisher at hand, especially when starting out fresh!
 - Never leave the machine while it is running! Really.
 - Never open the safety door while the machine is powered
 - Don't hesitate to hit the red emergency button if something goes wrong *(it wont harm the machine to hit the e-stop)*
@@ -155,12 +156,13 @@ Vcarve has a very nice makerspace license scheme that you can apply for [here](h
 
 ### Fusion 360 - Alternative CAM software - Not for beginners
 
-Fusion 360 is 10x times more complicated than Vcarve but has a few advantages, especially when milling metals. 
+Fusion 360 is about 5x times more complicated than Vcarve but has a few advantages, especially when milling metals. 
 
 Some recommendations, not a complete guide: 
 
 * Position your models with z-up resting on top of the x-y zero plane, this makes it less complex to set up and keep track of your coordinate system.
 * Always 3d model your stock and add it to the CAM setup or most fusion CAM tools will not work.
+* [Easy to use Fusion360 post processor for GRBL](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/Humphrey-OpenbuildsGRBL.cps)
 * The [dogbone addin](https://github.com/caseycrogers/Dogbone) is a life saver.
 * [CAM tutorial](https://www.youtube.com/watch?v=VZU_Jpyyc5M)
 * [Some good fusion CAM links from Bitraf in Oslo, Norway - in Norwegian.](https://bitraf.no/wiki/Fusion_360)
