@@ -17,7 +17,11 @@ These machines are recommended for reproduction
 
 ### [Humphrey 3 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
 [![Humphrey3](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v3/img/installation/posing_with_assembled_machine.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
-*This Humphrey was comissioned and build by the members of Makerspace in Brumunddal*
+*This Humphrey was commissioned and assembled by the members of Makerspace in Brumunddal*
+
+### [Humphrey 4 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
+[![Humphrey4](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/Humphrey_v4/img/assembled_done.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/Humphrey_v4/README.md)
+*This Humphrey was commissioned by [Buene AS](http://buene.com)*
 
 ### [Hattori 1 - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hattori-small-format-cnc/README.md)
 [![Hattori1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori_CNCmill_version.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc/README.md)
