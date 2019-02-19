@@ -16,7 +16,7 @@ These machines are recommended for reproduction
 *This Humphrey version is extra long, with a "bathtub" in the back for experimental milling.*
 
 ### [Humphrey 3 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
-[![Humphrey3](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/img/installation/posing_with_assembled_machine.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/humphrey_v3/Readme.md)
+[![Humphrey3](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/img/installation/posing_with_assembled_machine.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 *This Humphrey was commissioned and assembled by the members of Makerspace in Brumunddal*
 
 ### [Humphrey 4 - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
