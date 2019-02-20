@@ -1,3 +1,17 @@
+# [Humphreys in the wild](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+*February 22, 2019*
+[![Humprey 1-4](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/img/humphrey_versions1to4.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+Four versions of the Humphrey large CNC machine are installed in different workshops. See pictures of their production, assembly and use or learn how to make one [here](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+
+# [Hedy takes the stage at Oslo Innovation week 2018](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hedy-pcb-cnc)
+*September 26, 2018*
+[![hedy team](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hedy-pcb-cnc/img/team.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hedy-pcb-cnc)
+For the third year in a row a fabricatable machine was given as an award at Oslo Innovation Week!
+
+[Hedy documentation here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hedy-pcb-cnc)
+
+[News article here](https://www.innomag.no/otovo-vant-oslo-innovation-award/)
+
 # [Hobo from FAB14 is now documented](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
 *August 2nd, 2018*
 [![hobo](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
@@ -7,6 +21,8 @@ Files, pictures and design wins&fails summary [here](https://github.com/fellesve
 *July 21st, 2018*
 [![Fab 14 video walkthrough](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/wiki-media/img/fab14still.jpg)](https://youtu.be/syCI9m8QGj4)
 Short video on what the fabricatable machines team did at FAB14, the annual Fab Lab conference. A great documentation of his personal experience at FAB14 by Torbjørn Nordvik Helgesen is available [here](http://www.thnordvik.com/fab14touluse).
+
+[Fabricatable axis workshop video and information from FAB14](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Workshops#linear-axis-making)
 
 # [The fabricatable machines team is going to FAB14](http://www.fab14.org/)
 *July 9th, 2018*
