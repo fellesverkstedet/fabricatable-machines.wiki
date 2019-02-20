@@ -121,7 +121,7 @@ Vcarve has a very nice makerspace license scheme that you can apply for [here](h
 ### Exporting toolpaths from V-Carve
 - Double check that you have entered the correct material thickness in the job setup
 - Click the floppy disk icon to enter the toolpath export menu *(on the right hand panel)*
-- Make sure the grbl mm post processor is selected from the drop down menu (or even better, make a custom one for your machine. [Here is an example](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/humphrey_v2/Settings_backup/Grbl_mm_with_autoprobe_vcarve_postprocessor.pp)) 
+- Make sure the grbl mm post processor is selected from the drop down menu (or even better, make a custom one for your machine. [Here is an example](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/Settings_backup/Grbl_mm_with_autoprobe_vcarve_postprocessor.pp)) 
 - Hit the **Save toolpath(s)** button and save the job in your personal folder (dropbox is recommended for this).
 
 ### Running your job in UGS
