@@ -1,8 +1,8 @@
+# Machine setup using Universal Gcode Sender and Grbl
+
 How to set up you machine.
 
-# Using Universal Gcode Sender and Grbl
-
-## Setup
+## Equipment
 * This assumes that you have a CNC machine controlled by an arduino controller running [Grbl](https://github.com/gnea/grbl/wiki)
 * [Download the latest PLATFORM version of Universal Gcode Sender (UGS)](https://winder.github.io/ugs_website/#downloads) 
 * Install it on your computer
@@ -16,7 +16,7 @@ How to set up you machine.
 * Test that you can drive the machine in all axis and all directions 
 * Test measure that it moves the correct distance for all axis
 * Manually test that the limit switches trigger a response in the UGS interface
-* Make grbl [firmware changes](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#grbl-settings) via the UGS interface if neccesarry until the above works or the homeing routine will have to be pointless.
+* Make grbl [firmware changes](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#grbl-settings) via the UGS interface if neccesarry until the above works.
 
 ## Homing sequence
 
@@ -40,7 +40,9 @@ Activate homing and soft limits:
 * $21 = 0    (Hard limits enable, boolean)
 * $22 = 1    (Homing cycle enable, boolean)
 
-### Alternative 1: Homeing with coordinates stored in the controller file
+To enable hard limits you need limit switches in all directions.
+
+### Alternative 1: Homing with coordinates stored in the controller 
 
 Storing the work area home position in the controllers permanent memory:
 1. Insert a bit in the machine, preferably a pointy one so that it makes it easy to aim.
@@ -75,7 +77,7 @@ Make a home and probe cycle:
 > G92 Z###    ;make probe surface Z zero again **but with the offset we measured before!**<br>
 > G0 Z100	    ;move up off the plate to be safe<br>
 
-3. Find the **###** signs and replace them with the offset you noted down in step 8 before.
+3. Find the **###** characters and replace them with the offset you noted down in step 8 before.
 4. Save the file as **home_and_probe.gcode**, this file is your home and probe procedure.
 
 To use a home and probe cycle, either:
@@ -97,3 +99,8 @@ This method uses work-coordinates stored in a file and they are set each time yo
 This can be done by running a macro through UGS or running a gcode file containing the homeing procedure. This gcode can also be pasted into the start custom of post-processors so that it is run automatically before each job (which is safest).
 
 [Reference Gcode for homeing cycle](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/Settings_backup/home_and_probe_grbl.gcode)
+
+### Future improvement ideas
+* The probe plate could be wired to the z limit switch pin, then grbl could be compiled to support homing of individual axis and run a second homeing towards the plate. Then a new coordinate system could be used to store the difference between the probe plate and the leveled bed surface.
+
+
