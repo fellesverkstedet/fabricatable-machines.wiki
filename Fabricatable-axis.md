@@ -1,7 +1,7 @@
 Our goal is to make it possible for anyone to fab their own high quality linear and rotary positioning devices. Results so far a super promising, with [many machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family) based on this motions system in daily use.
 
 There are two core parts of fabricatable axis:
-* Moving to where you should be *(by fabing your own [rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/_edit#rack-and-pinion))*
+* Moving to where you should be *(by fabbing your own [rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/_edit#rack-and-pinion))*
 * Staying on course *(by fabbing your own [plain bearings](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/_edit#chamfer-rail) or use [roller bearings](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/_edit#roller-rail)*
 
 # Rack and Pinion 
@@ -75,7 +75,7 @@ Modifications: Rack tooth tip rounded to reduce undercut.
 
 [Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack.f3d)
 
-<details><summary>AIMATION</summary>
+<details><summary>ANIMATION</summary>
 
 ![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
 
@@ -83,7 +83,7 @@ Modifications: Rack tooth tip rounded to reduce undercut.
 
 Vs cycloid
 
-<details><summary>AIMATION</summary>
+<details><summary>ANIMATION</summary>
 
 ![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_rack_n_pinion.gif)
 
