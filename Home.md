@@ -13,4 +13,4 @@ Build more machines to increase production, build cheaper to increase availabili
 
 You can download the files for [individual machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family) or a [big .zip file with everything](https://github.com/fellesverkstedet/fabricatable-machines/archive/master.zip). If you improve on the designs you can share them back with a [pull request](https://help.github.com/articles/about-pull-requests/) 
 
-Feel free to expand and improve all sections of this project and wiki. (test)
+Feel free to expand and improve all sections of this project and wiki.
