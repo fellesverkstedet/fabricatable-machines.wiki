@@ -1,3 +1,7 @@
+Fabricatable machines has a wide variety for you to choose from and each one has its own version.
+
+
+
 *(please help expand this page)*
 
 So you want to fab your own machine? Awesome!
