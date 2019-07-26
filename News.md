@@ -1,3 +1,14 @@
+# [Wooden Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
+*July 26, 2019*
+
+[![Wooden Humphrey](http://img.youtube.com/vi/iexEcJaL6aU/0.jpg)](http://www.youtube.com/watch?v=iexEcJaL6aU "Wooden Humphrey")
+
+*Video, click to view on youtube*
+
+A wooden and therefore super easy to make version of the popular large CNC machine humphrey has been tested at Fellesverkstedet with very promising results! 
+
+[How to make a wooden humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md) 
+
 # [Humphreys in the wild](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 *February 22, 2019*
 [![Humprey 1-4](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/humphrey-large-format-cnc/img/humphrey_versions1to4.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
