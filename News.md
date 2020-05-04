@@ -1,3 +1,12 @@
+# First fabricatable machines paper published
+*May 4, 2020*
+
+The paper is open access and be downloaded at [dl.acm.org](https://dl.acm.org/doi/abs/10.1145/3374920.3374929). It was presented by Frikk Fossdal at [TEI2020](https://tei.acm.org/2020/) along with the awesome [Hurtig](https://github.com/frikkfossdal/fab_plotter) plotter demo machine that Frikk designed and fabricated.
+
+![Hurtig packed](https://raw.githubusercontent.com/frikkfossdal/fab_plotter/master/img/20200211-DSC_9266.jpg)
+*Hurtig packed for travel to Australia*
+
+
 # [Wooden Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
 *July 26, 2019*
 
