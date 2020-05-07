@@ -2,6 +2,18 @@ Here is a complete overview of all the machines made with the fabricatable machi
 
 # Refined machines
 These machines are recommended for reproduction
+
+### [Humphrey - large format CNC mill, metal gantry](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+[![Humphrey6](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/humphrey5-at-kuben-cropped.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+*A large format milling machine. This was first machine we made of equal size as the mother machine!*
+
+### [Humphrey - large format CNC mill, wood gantry](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+[![Humphrey6](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-with-3dprinthead.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
+*Naughty, yet nice. An all wood construction version of Humphrey with surprisingly high performance give the construction material*
+
+# Experimental and retired machines
+A an overview of earlier machines. Good to study to learn what went wrong, or to help improve.
+
 ### [Hedy - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
 [![Hedy 1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hedy-pcb-cnc/img/with_case_on_stage.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
 
@@ -39,20 +51,22 @@ These machines are recommended for reproduction
 [![Hattori4](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori4-at-kuben-vgs.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc/README.md)
 *A beefed up version that can mill upside down and is suitable for educational environments*
 
-### [Hector - luggage based CNC platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
-[![Hector in FAB14 in Toulouse France](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/hector-medium-format-cnc/img/hector_upgraded_photo.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
-*The fab Academy 2017 project of Jakob Nilsson. Can mill into objects much larger than itself*
-
-# Experimental and retired machines
-Good to study to learn what went wrong, or to help improve.
-
 ### [Hobo - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
 [![Hobo on car](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
 *A gantry based machine with inline skatewheels in v-groves. The wooden construction was a success, but the inline skatewheels where not rigid enough*
 
+### [Hector - luggage based CNC platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
+[![Hector in FAB14 in Toulouse France](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/hector-medium-format-cnc/img/hector_upgraded_photo.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
+*The fab Academy 2017 project of Jakob Nilsson. Can mill into objects much larger than itself*
+
 ### [Experimental machine by Fab Lab Digicsope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 [![digiscope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/files/Adricen/img/P1070182.JPG)](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 *Multiple purpose machine by Fab Academy students at Fab Lab Digiscope*
+
+### [Humphrito - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
+[![humphito](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrito-medium-format-cnc/img/gantry_iso.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
+
+*The baby version of humphrey. Worked ok but went too easily out of tuning (not reliable enough to be a useful machine)*
 
 ### [Hank - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
 [![Hank - medium format CNC mill](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/img/hank-first-cut.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
@@ -85,11 +99,6 @@ coming soon
 ### [Hemoglobe - plasma cutter](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hemoglobe-plasma-cutter/README.md)
 [![hemo](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hemoglobe-plasma-cutter/img/plasma-cutter-drawer-principle.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hemoglobe-plasma-cutter/README.md)
 *A plasma cutter with a work area of 2000mm x 1000mm*
-
-### [Humphrito - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
-[![humphito](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrito-medium-format-cnc/img/gantry_iso.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
-
-*The baby version of humphrey. Parts are fabricated but not yet assembled and tested*
 
 ### [Hulti - parallel processing 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
 [![hulti](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hulti-multiheaded-3d-printer/img/CAD/cad11_system3.png)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hulti-multiheaded-3d-printer/README.md)
