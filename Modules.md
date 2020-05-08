@@ -1,6 +1,13 @@
 The [module development](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development) folder contains individual machine components under development. The different modules combine to make a [Fabriactable axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis), and several Fabricatable axes combine to make a [Fabricatable machine](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). The modules are in various stages of development, some are rough ideas, some are refined and tested and some are abandoned. Bellow you find an overview of the most relevant modules.
+* [CNC friendly rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#cnc-friendly-rack-and-pinion)
+* [Eccentric bearing bushing](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#eccentric-bearing-bushing)
+* [Hootstrap bearing holders](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hootstrap-bearing-holders)
+* [HRBL machine control shield](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hrbl-machine-control-shield)
 
-### CNC friendly rack and pinion
+
+***
+
+# CNC friendly rack and pinion
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/svg/cnc-friendly-rack-and-pinion-joined-and-filled.svg)
 
 Our CNC friendly rack and pinion can be fabricated faster and easier than classic involute gears when using a 3 CNC axis milling machine. Since there are no sharp internal corners the geometry can be milled with larger bits. The pinion teeth are stronger than an equivalent involute gear teeth with the same tooth count and circumference. The tooth profile is based on the profile of cycloid curve and is very similar to classic bike chain roller and gear geometry.
@@ -13,18 +20,50 @@ This allows us to have a small enough pinion that no gearbox is needed between t
 * [Rhino and Grasshopper](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/rhino-and-grasshopper) *(with parametric generator)*
 
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/screenshot-freecad-generator.PNG)
+*Freecad file with parametric interface*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-making-of-joined-rack-detail.JPG)
+*Rack on Humphrey wood version*
 
 
-### Eccentric bushing
-Work in progress
 
+***
+# Eccentric bearing bushing
+*Not yet tested, feedback welcome*
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-feeacd-parameteric-interface.PNG)
 
-### Hootstrap bearing holders
+The eccentric bushing makes it possible to fine tune the position of a bearing against a rail. It is a simple 3D printed part and takes 5-10 minutes to print. It is designed *not* to take any loads from the bearing, but only assist in positioning the screw holding the bearing. Once the nut and screw is tightened, the load is transferred to the large washer on either side of the carriage stock.
+
+Thanks to the large washers that spreads the clamping force, the design permits machines to be made from softer and easier to mill materials than the open builds eccentric nut. The large washers and short distance from stock to bearing also increases rigidity. You only need regular easy to find hardware and it makes for a much cheaper solution than ready made-eccentric stud type track rollers.
+
+It is important to have a snug but not too tight fit inside the milled hole in the carriage. It is also important that your screw can self-tap in the bushing. So you might need to adjust the tolerances in the parametric [Freecad file](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/freecad-eccentric-bearing-bushing-generator.FCStd) to find the optimal parameters matching your 3D printer. Use a wrench or pliers to hold the flats when screwing. Don't forget to add the bearing, a small washer and a large washer to the screw before you screw on the eccentric bushing.
+
+BOM per bearing: 1 3D printed eccentric nut, 1 hex head machine screw, 2 large washers, 1 small washer and 1 nut.
+
+* [STL](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/eccentric-bushing-for-wooden-humphrey-m5-screw-9mm-hole-8mm-stock.stl) *(for replacing KRE16 track rollers on Wooden Humphrey with M5 machine screws and 16mm bearings)*
+* [STEP](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/eccentric-bushing-for-wooden-humphrey-m5-screw-9mm-hole-8mm-stock.step) *(for replacing KRE16 track rollers on Wooden Humphrey with M5 machine screws and 16mm bearings)*
+* [Freecad](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/freecad-eccentric-bearing-bushing-generator.FCStd) *(with parametric generator)*
+* [Freecad assembly for illustration](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/assembly-cross-section-for-illustration.FCStd) *(cross section)*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-assembly-cross-section-view.PNG)
+*Cross section of assembly in carriage stock*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-assembly.PNG)
+
+*Assembly before mounting to machine*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/stud-type-track-roller-kre16-pp-16x9x28-mm-kugel-lager-express.jpg)
+
+*This is a KRE16 stud type that the eccentric bushing is meant be low cost and lower perforce alternative to*
+
+***
+# Hootstrap bearing holders
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/img/3D-printed_rollers.JPG)
-[Work in progress](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hootstrap)
 
+This is early work in progress. The files can be found [here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hootstrap). The goal of is facilitate the building of custom machines with only traditional wood working equipment for the instances where someone does not have access to a large format milling machine.
 
-### HRBL machine control shield
+***
+# HRBL machine control shield
 ![](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hrbl-shield/img/HRBL_soldered_frontside.jpg)
 
 The [HRBL-shield](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hrbl-shield) makes it fast and easy to wire up favorite integrated closed loop stepper motors. It designed to be bot easy to CNC mill yourself or order ready-made from a boardhouse.
