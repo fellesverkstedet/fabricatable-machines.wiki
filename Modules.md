@@ -1,5 +1,6 @@
 The [module development](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development) folder contains individual machine components under development. The different modules combine to make a [Fabriactable axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis), and several Fabricatable axes combine to make a [Fabricatable machine](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). The modules are in various stages of development, some are rough ideas, some are refined and tested and some are abandoned. Bellow you find an overview of the most relevant modules.
 * [CNC friendly rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#cnc-friendly-rack-and-pinion)
+* [CNC friendly gears](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#cnc-friendly-gears)
 * [Eccentric bearing bushing](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#eccentric-bearing-bushing)
 * [Hootstrap bearing holders](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hootstrap-bearing-holders)
 * [HRBL machine control shield](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hrbl-machine-control-shield)
@@ -19,18 +20,34 @@ This allows us to have a small enough pinion that no gearbox is needed between t
 * [Freecad](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/freecad) *(with parametric generator)*
 * [Rhino and Grasshopper](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/rhino-and-grasshopper) *(with parametric generator)*
 
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/screenshot-freecad-generator.PNG)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/img/screenshot-freecad-generator.PNG)
 *Freecad file with parametric interface*
 
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-making-of-joined-rack-detail.JPG)
-*Rack on Humphrey wood version*
-
+*Joined rack on Humphrey wood version*
 
 
 ***
+# CNC friendly gears
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/img/cnc-friendly-gears-inside-and-outside-example.png)
+
+These gears are meant for driving rotary axes, gearboxes and more. The files published are meant for our standard 8 tooth pinion on an 8mm Nema23 motor shaft. But you can both scale the files and use the parametric generator in Grasshopper to generate custom gears. We have published gear ratios from 1:2 to 1:20 in both internal and external teeth versions:
+
+* [DXF](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/dxf)
+* [SVG](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/svg)
+* [Rhino and Grasshopper](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/cnc-friendly-rack-and-pinion/rhino-and-grasshopper) *(with parametric generator)*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/img/cnc-friendly-gears-1.PNG)
+*Gear ration 1:2 to 1:6*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/img/cnc-friendly-gears-2.PNG)
+*Gear ration 1:7 to 1:20*
+
+***
 # Eccentric bearing bushing
-*Not yet tested, feedback welcome*
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-feeacd-parameteric-interface.PNG)
+*Not yet tested, test feedback welcome*
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-assembly.PNG)
+*Assembly before mounting to machine*
 
 The eccentric bushing makes it possible to fine tune the position of a bearing against a rail. It is a simple 3D printed part and takes 5-10 minutes to print. It is designed *not* to take any loads from the bearing, but only assist in positioning the screw holding the bearing. Once the nut and screw is tightened, the load is transferred to the large washer on either side of the carriage stock.
 
@@ -45,12 +62,10 @@ BOM per bearing: 1 3D printed eccentric nut, 1 hex head machine screw, 2 large w
 * [Freecad](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/freecad-eccentric-bearing-bushing-generator.FCStd) *(with parametric generator)*
 * [Freecad assembly for illustration](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/assembly-cross-section-for-illustration.FCStd) *(cross section)*
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-feeacd-parameteric-interface.PNG)
+
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-assembly-cross-section-view.PNG)
 *Cross section of assembly in carriage stock*
-
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/eccentric-bearing-bushing-assembly.PNG)
-
-*Assembly before mounting to machine*
 
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/eccentric-bearing-bushing/img/stud-type-track-roller-kre16-pp-16x9x28-mm-kugel-lager-express.jpg)
 
