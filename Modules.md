@@ -9,7 +9,7 @@ The [module development](https://github.com/fellesverkstedet/fabricatable-machin
 ***
 
 # CNC friendly rack and pinion
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/svg/cnc-friendly-rack-and-pinion-joined-and-filled.svg)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/cnc-friendly-rack-and-pinion/img/cnc-friendly-rack-and-pinion.PNG)
 
 Our CNC friendly rack and pinion can be fabricated faster and easier than classic involute gears when using a 3 CNC axis milling machine. Since there are no sharp internal corners the geometry can be milled with larger bits. The pinion teeth are stronger than an equivalent involute gear teeth with the same tooth count and circumference. The tooth profile is based on the profile of cycloid curve and is very similar to classic bike chain roller and gear geometry.
 
