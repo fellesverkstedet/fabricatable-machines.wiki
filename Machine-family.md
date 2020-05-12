@@ -1,11 +1,11 @@
-Here is a complete overview of all the machines made with the fabricatable machine making system so far.
+Here is a complete overview of all the machines made with the fabricatable machine making system so far. This [YouTube playlist](https://www.youtube.com/playlist?list=PLJAnAE8YSL6AquZlzmbGff6beBvJuhY8Q) also have videos of the machines in action.
 
 # Refined machines
 These machines are recommended for reproduction
 
 ### [Humphrey - large format CNC mill, metal gantry](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 [![Humphrey6](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/humphrey5-at-kuben-cropped.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
-*A large format milling machine. This was first machine we made of equal size as the mother machine!*
+*A large format milling machine. This was first machine we made of equal size as the mother machine and has gone through three generations of development*
 
 ### [Humphrey - large format CNC mill, wood gantry](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 [![Humphrey6](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-with-3dprinthead.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
