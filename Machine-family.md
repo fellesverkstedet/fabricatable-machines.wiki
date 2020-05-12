@@ -51,8 +51,8 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 [![Hattori4](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hattori-small-format-cnc/img/Hattori4-at-kuben-vgs.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc/README.md)
 *A beefed up version that can mill upside down and is suitable for educational environments*
 
-### [Hobo - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
-[![Hobo on car](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hobo-large-format-cnc)
+### [Hobo - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/hobo-large-format-cnc)
+[![Hobo on car](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/hobo-large-format-cnc/img/hobo-on-franciscos-gelenderwagen.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/hobo-large-format-cnc)
 *A gantry based machine with inline skatewheels in v-groves. The wooden construction was a success, but the inline skatewheels where not rigid enough*
 
 ### [Hector - luggage based CNC platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hector-medium-format-cnc)
@@ -63,38 +63,41 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 [![digiscope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/files/Adricen/img/P1070182.JPG)](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 *Multiple purpose machine by Fab Academy students at Fab Lab Digiscope*
 
-### [Humphrito - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
-[![humphito](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrito-medium-format-cnc/img/gantry_iso.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrito-medium-format-cnc/README.md)
-
+### [Humphrito - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines-archive/blob/master/humphrito-medium-format-cnc/README.md)
+[![humphito](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/humphrito-medium-format-cnc/img/gantry_iso.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/blob/master/humphrito-medium-format-cnc/README.md)
 *The baby version of humphrey. Worked ok but went too easily out of tuning (not reliable enough to be a useful machine)*
 
-### [Hank - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
-[![Hank - medium format CNC mill](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hank-medium-format-cnc/img/hank-first-cut.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hank-medium-format-cnc/README.md)
+### [Hank - medium format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines-archive/blob/master/hank-medium-format-cnc/README.md)
+[![Hank - medium format CNC mill](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/hank-medium-format-cnc/img/hank-first-cut.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/blob/master/hank-medium-format-cnc/README.md)
 *A gantry based CNC milling machine where a substantial amount of the parts can be fabricated on a CNC mill*
 
-### [Award Plotter - CNC mill variation](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter/README.md)
-[![award-cnc](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/27-5mm-aluminium-cut-with-trochoidal-milling-strategy-at-5mm-pass-depth.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter/README.md)
+### [Award Plotter - CNC mill variation](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter/README.md)
+[![award-cnc](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/award-plotter/img/27-5mm-aluminium-cut-with-trochoidal-milling-strategy-at-5mm-pass-depth.JPG)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter/README.md)
 *CNC mill experiment from extra parts left after award plotter trophy. Became very precise, could easily mill pcbs for small SMD components*
 
-### [Award Plotter - pen plotter](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter)
-[![award pen](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/award-plotter)
+### [Award Plotter - pen plotter](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter)
+[![award pen](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter)
 *A pen plotter custom made as a trophy for Oslo Innovation Award 2017. Was started on stage by the crown princess of Norway with a push of a g-code starting button on the machine.*
 
 ### [TapeXY - laser cutter](https://github.com/jonnor/tapecore/tree/master/README.md#tapexy)
 [![tape xy](https://raw.githubusercontent.com/jonnor/tapecore/master/doc/tapexy-second.jpg)](https://github.com/jonnor/tapecore/tree/master/README.md#tapexy)
 *A laser cut lasercutter with corexy fishing line drive system*
 
-### [V-bird - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
-[![v-bird](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/Vbird-at-fab12-china.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry)
+### [V-bird - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry)
+[![v-bird](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/simple-gantry/img/Vbird-at-fab12-china.JPG)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry)
 *A milling machine hacked together at FAB12 China, from axes made during axes making workshop*
 
-### [Simple Gantry - laser cutter](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry/README.md)
-[![laser](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/simple-gantry/img/laserengraving.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/simple-gantry/README.md)
+### [Simple Gantry - laser cutter](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry/README.md)
+[![laser](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/simple-gantry/img/laserengraving.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry/README.md)
 *A diode based laser cutter. First complete machine made with cnc friendly cycloid rack and pinion and plain bearings*
 
 # Future machines
 On the drawing board or in early fabrication state. Feel very welcome to help develop these machines!
 coming soon
+
+### [Hübel - home friendly CNC](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hubel-home-friendly-cnc-mill/readme.md)
+[![hubel](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hubel-home-friendly-cnc-mill/img/hubel-family-sketch.PNG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hubel-home-friendly-cnc-mill/readme.md)
+*The hubel machine series will be home and human friendly. Dust, noise and fumes are contained inside integrated enclosures*
 
 ### [Hemoglobe - plasma cutter](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hemoglobe-plasma-cutter/README.md)
 [![hemo](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hemoglobe-plasma-cutter/img/plasma-cutter-drawer-principle.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hemoglobe-plasma-cutter/README.md)
