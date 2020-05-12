@@ -1,19 +1,4 @@
-#  Design considerations
-
-### Guidelines
-* Digital means distributable and reproducible
-* Design for reproducibility: Don’t make it fancy, make it simple
-* Optimize your bill of materials (BOM). Use parts that are cheap and easy to source
-* Sticking to standard fab lab inventory machines. Metaphor: Native browser compatibility vs custom plugins
-* Design for simple machine use, not fancy techniques. Avoid two-sided milling if possible. Tolerate badly configured machines. Accept runout, overhangs etc.
-* Reduce time required to machine/print/cut. If it is easy and fast to do, it will be done often.
-* Digital fabrication means cheap complexity in part. Increase part complexity to reduce part count and assembly time.
-* Make it simple to assembe. A machine should ideally be easy to build and not require handcraft skills.
-* Make it easy to tune and maintain. *(The holy grail is to make a reliable machine that can easily be operated by others. Most DIY machines become dust collectors)*
-* How far do you want to go? Buy a kit from china and make the box around it? Or push the boundaries of  DIY level and machine design freedom?
-
-
-###Choosing a digital fabrication technique
+### Choosing a digital fabrication technique
 
 **3D printers**
 
@@ -67,7 +52,7 @@ the bad:
 * Articulated joints - example: Thor DIY robot arm
 * Unsupported linear rail - example: most diy 3D printers, Nadyas MTM stages
 * Supported linear rail - example: most standad fab lab machines, the chamfer rail system
-![Axis types](./img/axis-types.jpg)
+![Axis types](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/axis-types.jpg)
 Our chamfer axis design fascilitates both supported and supported linear axis config. For making good CNC milling machines, we bolt the axis to the frame or gantry of the machine at even intervals.
 
 
@@ -78,7 +63,7 @@ Our chamfer axis design fascilitates both supported and supported linear axis co
 * Rack and pinion
 * Linear motor
 
-We have identifed rack and pinion as the easiest system to fabricate from scratch using standard fab lab machines (ShopBot). In order to have as little backlash and as high resolution/torque as possible we have developed [our own](https://github.com/fellesverkstedet/fabricatable-machines/Module development/Roller rack and pinion) geometry generator for CNC mill friendly rack and pinon.
+We have identified rack and pinion as the easiest system to fabricate from scratch using standard fab lab machines (ShopBot). In order to have as little backlash and as high resolution/torque as possible we have developed [our own](https://github.com/fellesverkstedet/fabricatable-machines/Module development/cnc-friendly-rack-and-pinion) geometry generator for CNC mill friendly rack and pinon.
 
 
 ### Motors
@@ -155,7 +140,7 @@ Different scorepoints:
 
 # The actual doing
 ### Steps overview as of 2017-11:
-![Fabrication steps overview](./img/fabricatable_machines-steps_overview_2017.jpg)
+![Fabrication steps overview](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/fabricatable_machines-steps_overview_2017.jpg)
 
 ### Sourcing part and materials:
 * Co-ops – buy together for discounts and efficiency *(if a fab lab stock necessary parts and materials, the threshold for people to start to building their own machines gets much lower)*
@@ -188,9 +173,9 @@ Different scorepoints:
 
 ### Tuning / calibrating your machine:
 * Be patient like a Zen master. Great machine calibration give great rewards.
-* Tweak the pressre of you glide blocks/ v-wheels before with the pinion disengaged from the rack
+* Tweak the pressure of you glide blocks/ v-wheels before with the pinion disengaged from the rack
 * Tweak the pinion pressure on the rack with the help of the motor plates once you are done with the glide bloacks / v-wheels
-* If you are real fancy you use software to compensate for unenven motion
+* If you are real fancy you use software to compensate for uneven motion
 
 ### Using your machine and sharing back:
 * Make spare parts
@@ -225,17 +210,17 @@ A cycloid is the curve described by a point on a rolling circle. This curve desc
 
 <details><summary>AIMATION</summary>
 
-![Cycloid animation](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Cycloid_f.gif)
+![Cycloid animation](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/Cycloid_f.gif)
 
 _Animation by [Zorgit](https://commons.wikimedia.org/wiki/User:Zorgit)_
 
 </details>
 
 
-![Cycloid with radius 1 ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_radius_1_with_scale.svg)
+![Cycloid with radius 1 ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/cycloid_radius_1_with_scale.svg)
 
-This curve is a .SVG file of a cycloid for a pinion with radius 1 _(Made with [http://fooplot.com](http://fooplot.com))_ It can be downloaded and and scaled, here is a [clean version without the axis and grid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1.svg) 
-and an [Inkscape friendly version](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/cycloid_radius_1_inkscape.svg)
+This curve is a .SVG file of a cycloid for a pinion with radius 1 _(Made with [http://fooplot.com](http://fooplot.com))_ It can be downloaded and and scaled, here is a [clean version without the axis and grid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/cycloid_radius_1.svg) 
+and an [Inkscape friendly version](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/cycloid_radius_1_inkscape.svg)
 
 ### Involute geometry
 
@@ -249,15 +234,15 @@ An umodified rack and pinon based on the involute curve would have completely st
 
 Involute spiral
 
-![Involute spiral](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_spiral.svg)
+![Involute spiral](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/involute_spiral.svg)
 
-[Clean curve for CAD](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_clean_origo_in_corner.svg)
+[Clean curve for CAD](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/involute_clean_origo_in_corner.svg)
 
 _(Made with [http://fooplot.com](http://fooplot.com))_ 
 
 Straight rack teeth
 
-![Straight rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/Tip_radius.jpg)
+![Straight rack](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/Tip_radius.jpg)
 
 _Made by [GearHeads](https://en.wikipedia.org/wiki/User:GearHeads)[CC_BY_SA-3.0](http://creativecommons.org/licenses/by-sa/3.0/) via Wikimedia Commons_
 
@@ -270,13 +255,13 @@ However, the geometry is often modified slightly to increase performance, smooth
 Base configuration: Pressure angle 6.8 deg, pitch 5 mm, 8 teeth, module 1.5915 mm, base circle Ø12,64 mm.
 Modifications: Rack tooth tip rounded to reduce undercut.
 
-[STEP model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack_STEP.step)
+[STEP model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/involute_rack_STEP.step)
 
-[Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/involute_rack.f3d)
+[Fusion360 model](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/involute_rack.f3d)
 
 <details><summary>ANIMATION</summary>
 
-![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_rack_n_pinion.gif)
+![Involute gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/involute_rack_n_pinion.gif)
 
 </details>
 
@@ -284,7 +269,7 @@ Vs cycloid
 
 <details><summary>ANIMATION</summary>
 
-![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_rack_n_pinion.gif)
+![Cycloid gif](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/cycloid_rack_n_pinion.gif)
 
 </details>
 
@@ -292,11 +277,11 @@ Both use 40mm effective dia and 8 mm core.
 
 Involute
 
-![Involute](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/involute_both_position.JPG)
+![Involute](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/involute_both_position.JPG)
 
 Cycloid
 
-![Cycloid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/cycloid_both_position.JPG)
+![Cycloid](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/cycloid_both_position.JPG)
 
 
 [Cycloid DXF of rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/raw/master/wiki-media/40_circ_8_teeth_pinion_and_cycloid_rack.dxf)
@@ -351,7 +336,7 @@ It is possible to make the motor move in smaller increments then the full steps,
 [Micro-stepping myths](https://www.micromo.com/media/wysiwyg/Technical-library/Stepper/6_Microstepping%20WP.pdf) [(Mirror)](http://www.machinedesign.com/archive/microstepping-myths)
 [Discussion of the micro-stepping myth article](https://openbuilds.com/threads/torque-and-micro-stepping.9235/)
 
-![Micro-step torque](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/incremental_torque.png)
+![Micro-step torque](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/incremental_torque.png)
 
 This is similar to what happens when you try to manually force the motor shaft away from it's held position. A microscopic turning of the axis generates almost no counter torque from the motor but as you push further the counter force builds up until you are fighting the full torque of the motor. It will feel like you are fighting a magnetic spring. If you press harder than the motor can resist then it will "slip" past the next full step and again feel springy, but in a new held position.
 
@@ -364,7 +349,7 @@ Example:
 
 Result: The counter force against our fingers will be ~71% of the full force the motor can generate.
 
-![Deflection torque](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/deflection_torque.png)
+![Deflection torque](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/deflection_torque.png)
 
 The exact same amount of force will be generated if the shaft is held fixed (by you or by friction) and the stepper driver is instructed to:
 * take a half step forward, or
@@ -374,7 +359,7 @@ The exact same amount of force will be generated if the shaft is held fixed (by 
 
 Exception: Many stepper drivers are programmed to reduce the motor holding torque after they are left standing still for a short while, they do this to reduce unnecessary heat buildup in the motor since they assume that more force is needed to move the load than to hold it.
 
-Here is a graph comparing three pinon sizes and the maximum theoretical pushing forces that they can generate using the same motor.![pinion force with microsteps](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/theory/img/pinion_force_200s_3Nm_motor.png)
+Here is a graph comparing three pinon sizes and the maximum theoretical pushing forces that they can generate using the same motor.![pinion force with microsteps](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/theory/img/pinion_force_200s_3Nm_motor.png)
 
 In this example the friction forces are 280 N and the motion system will not move if the force generated is below that. Meaning that for example the @60 mm pinion would not be able to make moves smaller than 0.2 mm, regardless of the micro-stepping level. Please note that these are theoretical max values so the actual smallest possible movement increment will be even less.
 
