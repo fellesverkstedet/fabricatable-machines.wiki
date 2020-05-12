@@ -8,6 +8,7 @@ We coined the term "fabricatable" for this project. It means that something is d
 Yet digital manufacturing can be demanding handiwork as well. Milling angled surfaces or two-sided features is easy for an experienced fabricator, but can be a show-stopper for a first time machine builder. Additionally the fancy two sided features could cost more in professional manufacturing, or decrease the project start motivation of a seasoned pro. Here are some core tips for how to design fabricatable:
 
 * Prefer 2D over 3D geometry
+* Use open software, if your can't then make sure you publish both source files and files that can be imported into other design programs like .step, .dxf and .svg.
 * Keep assembly simple
 * Avoid or reduce the need for handicraft finishing and assembly skills
 * Design for fabrication tools that most people have access to *(like standard fab lab machines)*
@@ -37,7 +38,7 @@ Additionally it is good to reflect on balancing these three design properties, t
 All fabricatable machines have a name starting with the letter "H". This helps build a family of machines and forces playful and creative names. If you are stuck, try to think of a word that describes the properties or intentions of your machine. For instance "Hattori", a small and agile machine that was intended to do high speed machining in metal, was named after the sword smith [Hatori Hanzo](https://killbill.fandom.com/wiki/Hattori_Hanz%C5%8D) in Kill Bill. Also don't be shy about simply switching the first letter of a word describing your design, like the [Hootstrap](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/README.md) bootstrapping machine and the [HRBL-shield](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hrbl-shield/README.md) for the GRBL firmware.
 
 # Document it!
-* Dont be shy about making pull request. 
+* Don't be shy about making pull requests 
 * Give credit when you base components of your design on someone elses work
 * Document on this wiki
 
