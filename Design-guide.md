@@ -1,0 +1,51 @@
+* This page is under development, please help expand it*
+
+So you want to design a new Fabricatable machine? Awesome! Bellow you you find an overview of guiding principles when designing a Fabricatable machine.
+
+# Make it *"fabricatable"*!
+We coined the term "fabricatable" for this project. It means that something is designed to be as easy as possible to fabricate, also for someone with little skills or training in machine building. Digital manufacturing helps vastly with this, because design complexity and locating features can be built into the shared design files (for instance parts simply click together thanks to milled slots and similar, instead of needing careful alignment with touch dials and calipers). This means that a lot of the hard work has been done in CAD instead of through manual fitting and handiwork. Now millions of people can download the files and "inherit" the predigested design work done in CAD. If one of those millions makes a design improvement and submit it with a pull request, millions of people can again benefit from the improvement with minimal effort or time spent.
+
+But digital manufacturing can be demanding handiwork as well. Milling angled surfaces or two-sided features is easy for an experienced fabricator, but can be a show stopper for a first time machine builder. Additionally the fancy two sided features could cost more in professional manufacturing, or decrease the project start motivation of a seasoned pro. Here are some core tips for how to design fabricatable:
+
+* Prefer 2D over 3D geometry
+* Keep assembly simple
+* Avoid handicraft finishing and assembly skills
+* Design for fabrication tools that most people have access to *(like standard fab lab machines)*
+* Keep the Bill of Materials (BOM) short and easy
+* Try to maximize the amount vitamins that can be self made instead of store bought
+* Done underestimate the power  of human laziness. If it is a lot of work, few people will want to do it. Keep it super simple
+
+Additionally it is good to reflect on the balacning these three they are usally in juxtaosition
+* Maximum degree of DIY, can be made in the wild anywhere
+* Low handiwork skills, prior experience, money and time investment needed
+* High performace and low maintanence
+
+# Shared design language makes a family
+* Sharp external corners should have a 4mm chamfer + 2mm radius fillets
+* Use only a 2mm radisu fillet of a large chamfer is not suitable
+* Embed our [logo](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/fabricatable-machines-logo-single-stroke.dxf) and your own name in the files *(for instance on the front gantry face, cabinet wall etc.)*
+
+
+# Some general golden rules of machines design
+* No chain is stronger than its weakest link. Balance the design, there is no point putting a 9kg 3kw spindle on a gantry made from wood.
+* Golden section of wheel placement
+* Prefer supported rails over unsupported rails
+* Make it a friendly machine, think of the user experience in getting to know the machine and in daily use.
+
+# Give it a name starting with H
+All fabricatable machines have a name starting with the letter "H". This helps build a family of machines and forces playful and creative names. If you are stuck, try to think of a word that describes the properties or intentions of your machine. For instance "Hattori", a small and agile machine that was intended to do high speed machining in metal, was named after the sword smith [Hatori Hanzo](https://killbill.fandom.com/wiki/Hattori_Hanz%C5%8D) in Kill Bill. Also don't be shy about simply switching the first letter of a word describing your design, like the [Hootstrap](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/README.md) bootstrapping machine and the [HRBL-shield](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hrbl-shield/README.md) for the GRBL firmware.
+
+# Document it!
+* Dont be shy about making pull request. 
+* Give credit when you base components of your design on someone elses work
+* Document on this wiki
+
+# Be open license aware
+The work on this repository is published under a [Creative commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+
+# Further reading
+* [Machines that make](http://mtm.cba.mit.edu/) at CBA MIT
+* MIT [FUNdaMENTALS](http://pergatory.mit.edu/resources/FUNdaMENTALS.html) of machine design
+* [Numerical control](https://en.wikipedia.org/wiki/Numerical_control) on Wikipedia
+
+*Page started by Jens Dyvik on 11th May 2020*
