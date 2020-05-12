@@ -45,6 +45,11 @@ All fabricatable machines have a name starting with the letter "H". This helps b
 # Be open license aware
 The work on this repository is published under a [Creative commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
+# Design software links
+* [Freecad](https://www.freecadweb.org/) for machine design and CAM
+* [Inkscape](https://inkscape.org/) for vector graphics and documentation
+* [GIMP](https://www.gimp.org/) for editing image documentation
+
 # Further reading
 * [Machines that make](http://mtm.cba.mit.edu/) at CBA MIT
 * MIT [FUNdaMENTALS](http://pergatory.mit.edu/resources/FUNdaMENTALS.html) of machine design
