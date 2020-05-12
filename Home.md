@@ -1,6 +1,5 @@
-### [Getting started](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Getting-started)
 ### [Machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family)
-### [Fabricatable axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis)
+### [Fabricatable axes](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes)
 ### [News](https://github.com/fellesverkstedet/fabricatable-machines/wiki/News)
 
 A *fabricatable machine* is a computer-controlled fabrication machine that can be made using a standard set of existing computer-controlled machines; with minimal use of speciality parts, processes or skills.
@@ -14,3 +13,22 @@ Build more machines to increase production, build cheaper to increase availabili
 You can download the files for [individual machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family) or a [big .zip file with everything](https://github.com/fellesverkstedet/fabricatable-machines/archive/master.zip). If you improve on the designs you can share them back with a [pull request](https://help.github.com/articles/about-pull-requests/) 
 
 Feel free to expand and improve all sections of this project and wiki.
+
+# Getting started
+
+So you want to fab your own machine? Awesome!
+
+Fabricatable machines has a wide variety for you to choose from and each one has its own version. There is a lot of info and files in this repo, so here is guide to getting started:
+
+### Step 1 - fab a single axis from a cheap material
+
+For instance the Z axis from a machine like [Hattori](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/hattori-small-format-cnc) or [Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc). We like valchromat a lot. It is a little denser than normal mdf and looks pimp.
+
+We buy most of our electronic components from Aliexpress. You find links in the documentation page of the individual machines.
+
+### Step 2 - fab the axis from the material the machine was designed for
+
+### Step 3 - fab the entire machine
+
+### Step 4 - give feedback on the [issues](https://github.com/fellesverkstedet/fabricatable-machines/issues) page and upload new or improved files
+
