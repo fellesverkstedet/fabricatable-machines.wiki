@@ -1,9 +1,9 @@
 These fabricatable axes are built up from individual [modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) and come together to form a complete [machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). We are in the middle of the development of a new generation of axes. We have identified four main axis types for different machine needs and fabrication equipment:
 
-* [Rigid axis] – for fast fabrication of rigid machines like CNC mills
-* [Flex axis] – for fast fabrication of non contact machines light duty machines like 3D printers, pen plotters and laser cutters 
-* [Bootstrap axis] – for making large machines without access to a large format CNC mill
-* [Proper axis] – for making machines suitable for industrial use
+* [Rigid axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes#rigid-axis) – for fast fabrication of rigid machines like CNC mills
+* [Flex axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes#flex-axis) – for fast fabrication of non contact machines light duty machines like 3D printers, pen plotters and laser cutters 
+* [Bootstrap axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes#bootstrap-axis) – for making large machines without access to a large format CNC mill
+* [Proper axis](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes#proper-axis) – for making machines suitable for industrial use
 
 # Rigid axis
 *Status: In use on Metal Humphrey, Wood Humphrey and Hurtig, pending design revision and parametric generator*
