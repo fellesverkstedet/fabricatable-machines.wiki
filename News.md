@@ -1,3 +1,14 @@
+# Major wiki overhaul
+*May 30th, 2020*
+
+The project documentation has gotten lots of updates. Here is a summary:
+*  
+* 
+* 
+* 
+* 
+* 
+
 # First fabricatable machines paper published
 *May 4, 2020*
 
