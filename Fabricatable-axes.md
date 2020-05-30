@@ -1,13 +1,31 @@
-Our goal is to make it possible for anyone to fab their own high quality linear and rotary positioning devices. Results so far a super promising, with [many machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family) based on this motions system in daily use.
+These fabricatable axes are built up from individual [modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) and come together to form a complete [machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). We are in the middle of the development of a new generation of axes. We have identified four main axis types for different machine needs and fabrication equipment:
 
-There are two core parts of fabricatable axis:
-* Moving to where you should be *(by fabbing your own [rack and pinion](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/#rack-and-pinion))*
-* Staying on course *(by fabbing your own [plain bearings](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/#chamfer-rail) or use [roller bearings](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axis/#roller-rail)*
+* [Rigid axis] – for fast fabrication of rigid machines like CNC mills
+* [Flex axis] – for fast fabrication of non contact machines light duty machines like 3D printers, pen plotters and laser cutters 
+* [Bootstrap axis] – for making large machines without access to a large format CNC mill
+* [Proper axis] – for making machines suitable for industrial use
 
+# Rigid axis
+*Status: In use on Metal Humphrey, Wood Humphrey and Hurtig, pending design revision and parametric generator*
 
-# Roller rail
+CNC milled parts with self locating features form the axis and axis plate. 3D printed concentric bushings on bearing screws enables tuning. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and CNC milled from high performance plastics like Polycarbonate or POM. The pinion is CNC milled from 12.7mm POM/Delrin or similar.
 
-### First tests
+Pros
+* Fast to fabrictae
+* Can be made with a wide variety of sheet materials:  Plywood, MDF, POM, HPL, Aluminium etc.
+* Modular rack, can be replaced/upgraded
+* High degreee of DIY
+* Medium to high postional accuracy
+* Medium ridity
+* No exotic hardware
+
+Cons
+* Requires large format CNC milling machine
+* More vulnarbale to dust build-up than v-wheels and linear rails
+* Many tuning points
+* Tuning requires patience
+
+### First tests aluminum version
 
 The roller axis is a linear guide system that uses 12 ball bearings mounted on eccentrically adjustable spacers. 
 This design is made from aluminium plate.
@@ -67,3 +85,70 @@ The roller axis and dust cover system has successfully been installed on Humphre
 
 
 [Just the vipers and dust covers](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
+
+# Flex axis
+*Status: Concept phase, early ideas*
+
+Inspired by and based on the great work of Jake Read on [flexure based bearing mounting](https://gitlab.cba.mit.edu/jakeread/pgd)
+
+Laser cut or CNC milled axis and axis plate parts with self locating features. Bearings and stepper motor are mounted direcly to flex ures on the axis plate. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and made from the same material as the axis and axis plates. The pinion is 3D printed.
+
+Potential pros
+* No tuning needed
+* Can be made with a laser cutter
+* High postional accuracy
+* Suitable gateway drug to machine building
+
+
+Potential cons
+* Requires high quality laser friendly plywood or POM/Delrin sheets for laser cut version
+* Low rigididty. Will wobble under load, acceleration and deceleration
+* Flex prussure might need to be tuned in CAD (dependent on a good parametricgenerator)
+
+# Bootstrap axis
+*Status: One axis made, not yet tested*
+
+Pros
+* Axis and axis plate can be made with traditional woodworking equipmentor be ready made hardware like a shelf
+
+Cons
+* Requires skillfull positioning of bearing holders and rack
+* Requires a manual wood working skills
+* Bearing holders takes a long time to print
+
+
+# Proper axis
+*Status: Concept phase, early ideas*
+
+Store bought linear rails in combination with gearbox driven rack and pinion. Mounted to a sturdy beam like a rectangular section steel tube or aluminum extrusion. The steel tube can be potentially leveled with slow curing epoxy.
+
+Potential pros
+* High rigidity
+* High positional accuracy
+* Low maintenance
+
+Potential cons
+* Higher cost
+* Less DIY
+* Requires manual metal working and epoxy casting skills.
+
+
+
+# Archive of earlier tests
+
+
+2020
+Linear rail
+
+2017
+Chamfer rail
+Chamfer rail rotating axis
+
+2016
+
+V-bird
+
+2015
+Column
+
+
