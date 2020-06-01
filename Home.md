@@ -4,7 +4,7 @@ The type of machines include CNC-milling, lasercutter, and 3d-printers.
 We want to enable individuals and communities to build their own production machines, to expand their own capabilities.
 Build more machines to increase production, build cheaper to increase availability, or build specialized machines tailored for specific purposes.
 
-![Humphrey rail](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/02humphrey-detail-of-joined-updside-down-rails.jpg)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/img/modules-axes-machines.png)
 
 The project consists of three main levels: Individual [fabricatable modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) make linear and rotary [fabricatable axes](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes) which again can be compiled into complete [fabricatable machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). 
 
@@ -29,4 +29,6 @@ We buy most of our electronic components from Aliexpress. You find links in the 
 ### Step 3 - fab the entire machine
 
 ### Step 4 - give feedback on the [issues](https://github.com/fellesverkstedet/fabricatable-machines/issues) page and upload new or improved files
+
+![Humphrey rail](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/02humphrey-detail-of-joined-updside-down-rails.jpg)
 
