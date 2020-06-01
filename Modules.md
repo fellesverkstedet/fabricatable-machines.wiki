@@ -85,5 +85,14 @@ The [HRBL-shield](https://github.com/fellesverkstedet/fabricatable-machines/tree
 
 ![]( https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hrbl-shield/img/Hrbl2.jpg)
 
+***
+# Timing belt geared racked and pinion
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/timing-belt-geared-rack-and-pinion/img/first-print-assembled.JPG)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/timing-belt-geared-rack-and-pinion/img/first-print-parts.JPG)
+
+Files [here](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/timin-belt-geared-rack-and-pinion)
+
 
 [Back to home page](https://github.com/fellesverkstedet/fabricatable-machines/wiki)
