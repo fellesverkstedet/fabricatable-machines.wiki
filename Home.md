@@ -6,7 +6,7 @@ Build more machines to increase production, build cheaper to increase availabili
 
 ![Humphrey rail](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/02humphrey-detail-of-joined-updside-down-rails.jpg)
 
-The project consists of three main levels: Individual [fabricatable modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) make linear and rotay [fabricatable axes](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes) which again can be compiled into complete [fabricatable machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). 
+The project consists of three main levels: Individual [fabricatable modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) make linear and rotary [fabricatable axes](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes) which again can be compiled into complete [fabricatable machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family). 
 
 You can download the files for [individual machines](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family) or a [big .zip file with everything](https://github.com/fellesverkstedet/fabricatable-machines/archive/master.zip). If you improve on the designs you can share them back with a [pull request](https://help.github.com/articles/about-pull-requests/) 
 
