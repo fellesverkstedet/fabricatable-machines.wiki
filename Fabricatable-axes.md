@@ -8,9 +8,11 @@ These fabricatable axes are built up from individual [modules](https://github.co
 # Rigid axis
 *Status: In use on Metal Humphrey, Wood Humphrey and Hurtig, pending design revision and parametric generator*
 
+![Assembly](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/assembly.jpg)
+
 CNC milled parts with self locating features form the axis and axis plate. 3D printed concentric bushings on bearing screws enables tuning. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and CNC milled from high performance plastics like Polycarbonate or POM. The pinion is CNC milled from 12.7mm POM/Delrin or similar.
 
-Pros
+**Pros**
 * Fast to fabrictae
 * Can be made with a wide variety of sheet materials:  Plywood, MDF, POM, HPL, Aluminium etc.
 * Modular rack, can be replaced/upgraded
@@ -19,7 +21,7 @@ Pros
 * Medium ridity
 * No exotic hardware
 
-Cons
+**Cons**
 * Requires large format CNC milling machine
 * More vulnarbale to dust build-up than v-wheels and linear rails
 * Many tuning points
@@ -47,8 +49,6 @@ The test results were very promising.
 
 ### Pictures
 
-![Assembly](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/assembly.jpg)
-
 ![Iso](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/iso.JPG)
 
 ![Closeup](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/closeup.JPG)
@@ -71,7 +71,7 @@ The next step is to make a dust protection system. For this I am developing stan
 
 [Fusion 360 model of viper holder](https://a360.co/2KHZvXn)
 
-[More infor and a full working set of vipers and dust covers for Humprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
+[More info and a full working set of vipers and dust covers for Humprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
 
 ### Pictures
 
@@ -91,48 +91,55 @@ The roller axis and dust cover system has successfully been installed on Humphre
 
 Inspired by and based on the great work of Jake Read on [flexure based bearing mounting](https://gitlab.cba.mit.edu/jakeread/pgd)
 
-Laser cut or CNC milled axis and axis plate parts with self locating features. Bearings and stepper motor are mounted direcly to flex ures on the axis plate. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and made from the same material as the axis and axis plates. The pinion is 3D printed.
+Laser cut or CNC milled axis and axis plate parts with self locating features. Bearings and stepper motor are mounted directly to flexures on the axis plate. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and made from the same material as the axis and axis plates. The pinion is 3D printed.
 
-Potential pros
+**Potential pros**
 * No tuning needed
 * Can be made with a laser cutter
 * High postional accuracy
 * Suitable gateway drug to machine building
 
 
-Potential cons
+**Potential cons**
 * Requires high quality laser friendly plywood or POM/Delrin sheets for laser cut version
-* Low rigididty. Will wobble under load, acceleration and deceleration
-* Flex prussure might need to be tuned in CAD (dependent on a good parametricgenerator)
+* Low rigidity. Will wobble under load, acceleration and deceleration
+* Flex pressure might need to be tuned in CAD (dependent on a good parametric generator)
 
 # Bootstrap axis
 *Status: One axis made, not yet tested*
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/img/t2_skemake2.jpg)
 
-Pros
-* Axis and axis plate can be made with traditional woodworking equipmentor be ready made hardware like a shelf
+**Pros**
+* Axis and axis plate can be made with traditional woodworking equipment or be ready made hardware like a shelf
 
-Cons
-* Requires skillfull positioning of bearing holders and rack
+**Cons**
+* Requires skillful positioning of bearing holders and rack
 * Requires a manual wood working skills
 * Bearing holders takes a long time to print
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/img/assembly.jpg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hootstrap/img/slide_test.gif)
 
 # Proper axis
 *Status: Concept phase, early ideas*
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-isometric.PNG)
 
 Store bought linear rails in combination with gearbox driven rack and pinion. Mounted to a sturdy beam like a rectangular section steel tube or aluminum extrusion. The steel tube can be potentially leveled with slow curing epoxy.
 
-Potential pros
+**Potential pros**
 * High rigidity
 * High positional accuracy
 * Low maintenance
 
-Potential cons
+**Potential cons**
 * Higher cost
 * Less DIY
 * Requires manual metal working and epoxy casting skills.
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-front.PNG)
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-side.PNG)
 
 # Archive of earlier tests
 
