@@ -17,13 +17,13 @@ CNC milled parts with self locating features form the axis and axis plate. 3D pr
 * Can be made with a wide variety of sheet materials:  Plywood, MDF, POM, HPL, Aluminium etc.
 * Modular rack, can be replaced/upgraded
 * High degreee of DIY
-* Medium to high postional accuracy
+* Medium to high positional accuracy
 * Medium ridity
 * No exotic hardware
 
 **Cons**
 * Requires large format CNC milling machine
-* More vulnarbale to dust build-up than v-wheels and linear rails
+* More vulnerable to dust build-up than v-wheels and linear rails
 * Many tuning points
 * Tuning requires patience
 
@@ -34,10 +34,9 @@ This design is made from aluminium plate.
 
 For a self adjusting roller axis made from plastic see Rake Reeds work [here](https://gitlab.cba.mit.edu/jakeread/rctgantries)
 
-### Latest model files:
-[Link to Fusion 360 model of the test axis](https://a360.co/2tS8lvi)
-
-[Link to Step model of the test axis ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/Roller_carriage_without_dust_protection%20v5.step)
+### Files
+* [Link to Fusion 360 model of the test axis](https://a360.co/2tS8lvi)
+* [Link to Step model of the test axis ](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/Roller_carriage_without_dust_protection%20v5.step)
 
 ### Test results
 
@@ -65,45 +64,61 @@ The next step is to make a dust protection system. For this I am developing stan
 
 [Video of a test of the viper block (youtube)](https://www.youtube.com/watch?v=KTSRfEKhfqE)
 
-### Files
+### Files dust cover
 
-[Fusion 360 model of dust cover with cutter](https://a360.co/2KH44RR)
-
-[Fusion 360 model of viper holder](https://a360.co/2KHZvXn)
+* [Fusion 360 model of dust cover with cutter](https://a360.co/2KH44RR)
+* [Fusion 360 model of viper holder](https://a360.co/2KHZvXn)
 
 [More info and a full working set of vipers and dust covers for Humprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
 
-### Pictures
-
-![Cover apart](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/apart-cover.jpg)
-
+### Pictures dust cover
 ![Dust cover and test platform](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/Roller%20axis/img/assembled-cover-test.jpg)
 
 The roller axis and dust cover system has successfully been installed on Humphrey v2! 
 
 [All about Humhprey v2](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc#humphrey-v2)
 
-
 [Just the vipers and dust covers](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/humphrey-large-format-cnc/humphrey_v2/3d_prints)
 
 # Flex axis
-*Status: Concept phase, early ideas*
+*Status: Early test prints, not yet tested on a machine*
 
-Inspired by and based on the great work of Jake Read on [flexure based bearing mounting](https://gitlab.cba.mit.edu/jakeread/pgd)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis.jpeg)
 
-Laser cut or CNC milled axis and axis plate parts with self locating features. Bearings and stepper motor are mounted directly to flexures on the axis plate. Direct drive rack and pinion with naughty [CNC friendly rack and pinion]. The rack is modular and made from the same material as the axis and axis plates. The pinion is 3D printed.
+A linear and rotary axis that needs no tuning. Even the bearings are 3D printed, resulting in a very accessible BOM. The herring bone type gear helps stabilize against sideways loads. The pressure from the flexures compensates for the backlash in the 3D printed bearings.
 
-**Potential pros**
+**Pros**
 * No tuning needed
-* Can be made with a laser cutter
-* High postional accuracy
+* Can be made with only a 3D printer
+* Only M3 screws and stepper motor needed
+* High positional accuracy
 * Suitable gateway drug to machine building
 
-
-**Potential cons**
-* Requires high quality laser friendly plywood or POM/Delrin sheets for laser cut version
+**Cons**
 * Low rigidity. Will wobble under load, acceleration and deceleration
-* Flex pressure might need to be tuned in CAD (dependent on a good parametric generator)
+* Flex pressure might need to be tuned in with the Freead parametric generator files
+
+### Files
+* [Stl](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/herring-axis/stl) files for direct 3D printing
+* [Parametric freecad](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/herring-axis) files for generating custom axis lengths and rotation ratios
+
+### Pictures
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/linear_herring_axis_bottom_side.jpeg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/linear_herring_axis_top_side.jpeg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_topside.jpeg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_backside.jpeg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_parts.jpeg)
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_pinion_detail.jpeg)
+
+### Attributions
+* Heeringbone involute gear and rack with the [FCGear](https://github.com/looooo/freecad.gears) Freecad workbench by [looooo](https://github.com/looooo)
+* Threads for fastener with the [Fasteners](https://github.com/shaise/FreeCAD_FastenersWB) Freecad workbench by [shaise](https://github.com/shaise) and [ulrich1a](https://github.com/ulrich1a)
+* Dual arm flexures from from the the great work of Jake Read at [CBA](https://gitlab.cba.mit.edu/jakeread/pgd)
 
 # Bootstrap axis
 *Status: One axis made, not yet tested*
