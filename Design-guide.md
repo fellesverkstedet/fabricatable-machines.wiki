@@ -20,9 +20,13 @@ Additionally it is good to reflect on balancing these three design properties, t
 
 * Maximum degree of DIY, can be made in the wild anywhere
 * Low handiwork skills and prior experience needed, and low money and time investment needed.
-* High performace and low maintanence
+* High performace and low maintenance
+
+# Make use of our ready made components
+We have published files and generators for different types of [fabricatable axes](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Fabricatable-axes) that you can use to put together custom machine designs. The fabricatable axes are built up form individual [modules](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules) that you can use to building new axis types or other custom machine parts.
 
 # Shared design language makes a family
+Try to use these geometric features to help build a relationship and visual identity between all the fabricatable machines
 * Sharp external corners should have a 4mm chamfer + 2mm radius fillets
 * If a large chamfer is not suitable, use only a 2mm radius fillet
 * Embed our [logo](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/fabricatable-machines-logo-single-stroke.dxf) and your own name in the files *(for instance on the front gantry face, cabinet wall etc.)*
