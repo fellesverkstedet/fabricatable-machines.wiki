@@ -102,6 +102,8 @@ A linear and rotary axis that needs no tuning. Even the bearings are 3D printed,
 * [Stl](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/herring-axis/stl) files for direct 3D printing
 * [Parametric freecad](https://github.com/fellesverkstedet/fabricatable-machines/tree/master/Module%20development/herring-axis) files for generating custom axis lengths and rotation ratios
 
+Dependencies for parametric generator: [Freecad](https://www.freecadweb.org/) open source CAD program with Fastener and Gear workbenches installed *(the workbenches can be installed from the "Add-on manager" inside of Freecad)*. Once you have a file open in freecad, double click on the "Spreadsheet" object to edit inputs *(axis width, height, tolerance etc.)*. It can be nice to dock the 3D window and the spreadsheet window side by side.
+
 ### Pictures
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/linear_herring_axis_bottom_side.jpeg)
 
@@ -111,12 +113,29 @@ A linear and rotary axis that needs no tuning. Even the bearings are 3D printed,
 
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_backside.jpeg)
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/herring_roller_bearing_with_threads%20and_hex_key_hole_for_assembly.jpeg)
+
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_parts.jpeg)
 
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/rotary_herring_axis_pinion_detail.jpeg)
 
+### To do (as of 23 June 2020)
+* Test the herring flex axis on a complete machine
+* Refine/redo parametric generators
+* Develop solution for making longer axes with 3D printed modular rack pieces and lasercut/milled flat parts
+* Test herring rack on V-slot / C-Beam extrusion *(potential hybrid between flex axis and ready made alu extrusion from Openbuilds / Oooznest, see images bellow)*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/heering-axis-for-v-slot-extrusion-perspective.PNG)
+*Printing many modular rack pieces will take time, but require little manual labor. Damaged rack pieces can be replaced easily*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/heering-axis-for-v-slot-extrusion-front.PNG)
+*Note how the V-shaped profiles on the 3D printed rack part parts helps align position the rack pieces at the right height and in a parallel line*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/herring-axis/img/heering-axis-for-v-slot-extrusion-side.PNG)
+*The rack pieces could screw into nut pieces with M3 screws*
+
 ### Attributions
-* Heeringbone involute gear and rack with the [FCGear](https://github.com/looooo/freecad.gears) Freecad workbench by [looooo](https://github.com/looooo)
+* Herringbone involute gear and rack with the [FCGear](https://github.com/looooo/freecad.gears) Freecad workbench by [looooo](https://github.com/looooo)
 * Threads for fastener with the [Fasteners](https://github.com/shaise/FreeCAD_FastenersWB) Freecad workbench by [shaise](https://github.com/shaise) and [ulrich1a](https://github.com/ulrich1a)
 * Dual arm flexures from from the the great work of Jake Read at [CBA](https://gitlab.cba.mit.edu/jakeread/pgd)
 
