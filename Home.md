@@ -12,6 +12,9 @@ You can download the files for [individual machines](https://github.com/fellesve
 
 Feel free to expand and improve all sections of this project and wiki.
 
+![Self made parts vs storebought](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/hank-medium-format-cnc/img/hank-part-overview.jpg)
+_Storebought parts to the left VS self fabricated part to the right_
+
 # Getting started
 
 So you want to fab your own machine? Awesome!
@@ -31,4 +34,5 @@ We buy most of our electronic components from Aliexpress. You find links in the 
 ### Step 4 - give feedback on the [issues](https://github.com/fellesverkstedet/fabricatable-machines/issues) page and upload new or improved files
 
 ![Humphrey rail](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/02humphrey-detail-of-joined-updside-down-rails.jpg)
+_Self fabricated rack, pinion, rails and machine on Humphrey v1_
 
