@@ -5,7 +5,6 @@ The [module development](https://github.com/fellesverkstedet/fabricatable-machin
 * [Hootstrap bearing holders](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hootstrap-bearing-holders)
 * [HRBL machine control shield](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Modules#hrbl-machine-control-shield)
 
-
 ***
 
 # CNC friendly rack and pinion
@@ -26,6 +25,19 @@ This allows us to have a small enough pinion that no gearbox is needed between t
 ![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-making-of-joined-rack-detail.JPG)
 *Joined rack on Humphrey wood version*
 
+### Lessons learned from working with CNC friendly rack, pinion and gears
+
+Our design of the rack profile was inspired by the [OpenSCAD Roller Pinion Rack Profile](https://www.thingiverse.com/thing:18110) by [dammitcoetzee](https://www.thingiverse.com/dammitcoetzee) on Thingiverese. Which again was inspired by the commercially available [Nexen roller pinion](https://www.nexengroup.com/nxn/products/prod-nav/lp/Roller+Pinion+System). The nexen product uses high quality needle bearing cylinders as pinion teeth. We decided to explore the possibility of using a low friction low wear plastic like POM/Delrin for the pinion and have dumb static teeth and a single part instead. This would simplify BOM and fabrication _(making it more **Fabricatable**!)_ while keeping the large radius of internal corners so that the parts can be fabricated fast, cheap and easy with a CNC mill. Since the pinion has only 8 teeth and the rack several hundred we tweaked the proportions so that our standard pinion can be fabricated with a 1,5mm diameter bit or smaller, while the rack can be milled with a 3mm diameter bit or smaller. This helps keep overall fabrication time down.
+
+Narrowing the pinion tooth gaps and having a low tooth count has been important, because the a small circumference on the pinion makes it possible to have relatively stiff and high resolution positioning without a gearbox _(all professional CNC milling machines with a rack and pinion drive uses a gearbox in order to get sufficient stiffness)_. We also added a flat on the outer part of the pinion teeth for dust relief, because it is only the sides of the arc that makes the pinion tooth that does the positioning.
+
+Here is a summary of the our testing so far:
+
+**Fails**
+* 
+
+**Wins**
+* 
 
 ***
 # CNC friendly gears
