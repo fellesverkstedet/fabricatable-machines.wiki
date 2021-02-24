@@ -42,10 +42,10 @@ Here is a summary of the our testing so far:
 * Rack drive can be cumbersome for small machines. You need to either have the motor on the moving carriage, creating higher moment of inertia. Or have have a static motor and a rack protruding from the machine envelope during moves. So you need to choose between less snappy or unnecessary large footprint. But for instance for the [Hattori small format 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family#hattori-3---small-format-3d-printer) this was quite ok.
 
 **Wins**
-* Motion is smooth when well tuned _bBut quite as smooth as GT2 belts of ball/leadscrews)_
+* Motion is smooth when well tuned _(But not quite as smooth as GT2 belts or ball/leadscrews)_
 * Low backlash _(unfortunately not yet measured, but see photo of PCB milling bellow for reference)_
 * High enough resolution for most tasks so far
-* Scales well. Can be used on small machines and giant machines and there is no increase of elesticity the longer your axes are _(unlike belts and lead/ballscrews)_
+* Scales well. Can be used on small machines and giant machines and there is no increase of elasticity the longer you make your axes _(unlike belts and lead/ballscrews)_
 * Integrating the rack in the same part that provides rails and structural strength is sexy. Modular racks are great too.
 * Set screws work when we have three of them and M5 size _(Only one set screw and M4 was not enough and the pinion straitened slipping when the motor shaft heated up)_
 * Sufficiently stiff for small machines. But on the [Alu version of Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md#humphrey-made-with-aluminium-gantry-and-axis) the gantry weighs about 45kg with all motors and spindle. With so much weight the springiness of the steppers is still a problem, and the wear rate of pinions too high. Developing and testing fabricatable gearboxes is in our pipeline. A small early test with a fabricatable strainwave gear on youtube [here](https://youtu.be/JpRY5eMUFKg)
