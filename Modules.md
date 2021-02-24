@@ -27,17 +27,31 @@ This allows us to have a small enough pinion that no gearbox is needed between t
 
 ### Lessons learned from working with CNC friendly rack, pinion and gears
 
-Our design of the rack profile was inspired by the [OpenSCAD Roller Pinion Rack Profile](https://www.thingiverse.com/thing:18110) by [dammitcoetzee](https://www.thingiverse.com/dammitcoetzee) on Thingiverese. Which again was inspired by the commercially available [Nexen roller pinion](https://www.nexengroup.com/nxn/products/prod-nav/lp/Roller+Pinion+System). The nexen product uses high quality needle bearing cylinders as pinion teeth. We decided to explore the possibility of using a low friction low wear plastic like POM/Delrin for the pinion and have dumb static teeth and a single part instead. This would simplify BOM and fabrication _(making it more **Fabricatable**!)_ while keeping the large radius of internal corners so that the parts can be fabricated fast, cheap and easy with a CNC mill. Since the pinion has only 8 teeth and the rack several hundred we tweaked the proportions so that our standard pinion can be fabricated with a 1,5mm diameter bit or smaller, while the rack can be milled with a 3mm diameter bit or smaller. This helps keep overall fabrication time down.
+Our design of the rack profile was inspired by the [OpenSCAD Roller Pinion Rack Profile](https://www.thingiverse.com/thing:18110) by [dammitcoetzee](https://www.thingiverse.com/dammitcoetzee) on Thingiverese. Which again was inspired by the commercially available [Nexen roller pinion](https://www.nexengroup.com/nxn/products/prod-nav/lp/Roller+Pinion+System). The Nexen products use high quality needle bearing cylinders as pinion teeth. We decided to explore the possibility of using a low friction low wear plastic like POM/Delrin for the pinion and have dumb static teeth and a single part instead. This would simplify BOM and fabrication _(making it more **Fabricatable**!)_ while keeping the large radius of internal corners, so that the parts can be fabricated fast, cheap and easy with a CNC mill. Since the pinion has only 8 teeth and the rack several hundred we tweaked the proportions so that our standard pinion can be fabricated with a 1,5mm diameter bit or smaller, while the rack can be milled with a 3mm diameter bit or smaller. This helps keep overall fabrication time down.
 
-Narrowing the pinion tooth gaps and having a low tooth count has been important, because the a small circumference on the pinion makes it possible to have relatively stiff and high resolution positioning without a gearbox _(all professional CNC milling machines with a rack and pinion drive uses a gearbox in order to get sufficient stiffness)_. We also added a flat on the outer part of the pinion teeth for dust relief, because it is only the sides of the arc that makes the pinion tooth that does the positioning.
+Narrowing the pinion tooth gaps and having a low tooth count has been important, because the a small circumference on the pinion makes it possible to have relatively stiff and high resolution positioning without a gearbox _(all professional CNC milling machines with a rack and pinion drive uses a gearbox in order to get sufficient stiffness)_. We also added a flat on the outer part of the pinion teeth for dust relief, because it is only the sides of the arc of the pinion tooth that does the positioning.
 
 Here is a summary of the our testing so far:
 
 **Fails**
-* 
+* A bit hard to tune. _(If the motor with pinion is pushed too hard against the rack the movement gets wobbly and uneven, too far away and you get backlash)_
+* Milling the pinion with a 1mm bit is intimidating for some individuals
+* Drilling and tapping holes for set screws is intimidating for some individuals
+* Small pieces of 12-13mm thick POM/Delrin is hard to source economically for some individuals
+* Wear rate of a POM pinion running on an aluminum rack is too high. We have learnt that HPL sheets, polycarbonate or brass is more suitable for rack fabrication because the aluminum oxide accelerates wear. Wear rate on these materials is still unknown
+* Rack drive can be cumbersome for small machines. You need to either have the motor on the moving carriage, creating higher moment of inertia. Or have have a static motor and a rack protruding from the machine envelope during moves. So you need to choose between less snappy or unnecessary large footprint. But for instance for the [Hattori small format 3D printer](https://github.com/fellesverkstedet/fabricatable-machines/wiki/Machine-family#hattori-3---small-format-3d-printer) this was quite ok.
 
 **Wins**
-* 
+* Motion is smooth when well tuned _bBut quite as smooth as GT2 belts of ball/leadscrews)_
+* Low backlash _(unfortunately not yet measured, but see photo of PCB milling bellow for reference)_
+* High enough resolution for most tasks so far
+* Scales well. Can be used on small machines and giant machines and there is no increase of elesticity the longer your axes are _(unlike belts and lead/ballscrews)_
+* Integrating the rack in the same part that provides rails and structural strength is sexy. Modular racks are great too.
+* Set screws work when we have three of them and M5 size _(Only one set screw and M4 was not enough and the pinion straitened slipping when the motor shaft heated up)_
+* Sufficiently stiff for small machines. But on the [Alu version of Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md#humphrey-made-with-aluminium-gantry-and-axis) the gantry weighs about 45kg with all motors and spindle. With so much weight the springiness of the steppers is still a problem, and the wear rate of pinions too high. Developing and testing fabricatable gearboxes is in our pipeline. A small early test with a fabricatable strainwave gear on youtube [here](https://youtu.be/JpRY5eMUFKg)
+
+![](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/wood-humphrey-milled-pcb.JPG)
+_This FAB isb was milled on a [Wood humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md) with 1220mm work area width gantry with our standard CNC friendly rack and pinion and Nema 23 motors on all axes. The traces are 0,3mm wide!_
 
 ***
 # CNC friendly gears
