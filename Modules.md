@@ -44,8 +44,9 @@ Here is a summary of the our testing so far:
 **Wins**
 * Motion is smooth when well tuned _(But not quite as smooth as GT2 belts or ball/leadscrews)_
 * Low backlash _(unfortunately not yet measured, but see photo of PCB milling bellow for reference)_
-* High enough resolution for most tasks so far
-* Scales well. Can be used on small machines and giant machines and there is no increase of elasticity the longer you make your axes _(unlike belts and lead/ballscrews)_
+* High enough accuracy for most tasks so far
+* Scales well. Can be used on small machines and giant machines and there is no increase of elasticity the longer you make your axes. This is the same for all rack and pinion types. _(unlike belts and lead/ballscrews)_
+* No calibration of travel distance per motor revolution needed, and very little accumulated error or in positioning. This is the same for all rack and pinion types. _(unlike the need to measure degree of timing belt stretch)_
 * Integrating the rack in the same part that provides rails and structural strength is sexy. Modular racks are great too.
 * Set screws work when we have three of them and M5 size _(Only one set screw and M4 was not enough and the pinion straitened slipping when the motor shaft heated up)_
 * Sufficiently stiff for small machines. But on the [Alu version of Humphrey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md#humphrey-made-with-aluminium-gantry-and-axis) the gantry weighs about 45kg with all motors and spindle. With so much weight the springiness of the steppers is still a problem, and the wear rate of pinions too high. Developing and testing fabricatable gearboxes is in our pipeline. A small early test with a fabricatable strainwave gear on youtube [here](https://youtu.be/JpRY5eMUFKg)
