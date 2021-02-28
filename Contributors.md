@@ -5,7 +5,7 @@ Who have designed entire machines and made extensive documentation:
 
 - [Jens Dyvik](http://www.dyvikdesign.com/site/) - makes open tools for global collaboration and local manufacturing
 - [Jakob Nilsson](https://norlinkmakes.com/) - teacher at Kuben vidergående skole
-- [Frikk Fossdal](http://studiofres.com/) - PhD candidate at Western Norway University of Applied Sciences and freelance fabber
+- [Frikk Fossdal](http://frikkfossdal.com/) - PhD candidate at Western Norway University of Applied Sciences and freelance fabber
 
 # Additional contributors
 Who have helped improve documentation and design files:
