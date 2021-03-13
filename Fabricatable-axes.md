@@ -157,7 +157,7 @@ Dependencies for parametric generator: [Freecad](https://www.freecadweb.org/) op
 
 # Proper axis
 *Status: Concept phase, early ideas*
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-isometric.PNG)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/fabricatable-axis-proper/img/proper-axis-sketch-isometric.PNG)
 
 Store bought linear rails in combination with gearbox driven rack and pinion. Mounted to a sturdy beam like a rectangular section steel tube or aluminum extrusion. The steel tube can be potentially leveled with slow curing epoxy.
 
@@ -171,9 +171,9 @@ Store bought linear rails in combination with gearbox driven rack and pinion. Mo
 * Less DIY
 * Requires manual metal working and epoxy casting skills.
 
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-front.PNG)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/fabricatable-axis-proper/img/proper-axis-sketch-front.PNG)
 
-![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/fabricatable-axis-proper/img/proper-axis-sketch-side.PNG)
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/Module%20development/fabricatable-axis-proper/img/proper-axis-sketch-side.PNG)
 
 # Archive of earlier tests
 
