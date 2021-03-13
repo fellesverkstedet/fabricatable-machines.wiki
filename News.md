@@ -1,3 +1,14 @@
+# New machine with an new axis type in development
+*March 13th, 2021*
+![](https://fab.cba.mit.edu/classes/865.21/people/jensdyvik/img/hans-sketch-perspective.png)
+Jens Dyvik is particapting in this years MIT class [Rapid-Prototyping of Rapid-Prototyping Machines:
+How to Make Something that Makes (almost) Anything](http://fab.cba.mit.edu/classes/865.21/). He is using the class to boost the development of the large Cartesian research platform that he is building for his studio. Documentation in progress [here](https://fab.cba.mit.edu/classes/865.21/people/jensdyvik/#system).
+
+# Heavy duty pellet extruder project in progress
+*March 13th, 2021*
+![](https://tobben.gitlab.io/pellatis/img/rough_assembly.JPG)
+Jens Dyvik is collaborating with Torbjørn Ludvigsen *(of Hangprinter fame)* in making a heavy duty pellet extruder. So far the files are published externally on this project [homepage](https://tobben.gitlab.io/pellatis/) and [repo](https://gitlab.com/tobben/pellatis).
+
 # First fabricatable machines paper published
 *May 4, 2020*
 
