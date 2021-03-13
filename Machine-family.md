@@ -8,6 +8,8 @@ These machines are recommended for reproduction
 
 *A large format milling machine. This was first machine we made of equal size as the mother machine and has gone through three generations of development*
 
+***
+
 # Experimental and retired machines
 A an overview of earlier machines. Good to study to learn what went wrong, or to help improve.
 
@@ -37,7 +39,32 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 
 *The fab Academy 2017 project of Jakob Nilsson. Can mill into objects much larger than itself*
 
-### [Experimental machine by Fab Lab Digicsope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
+### [Robert Harts machine - 2018 How to Make Something that Makes (almost) Anything)](https://fab.cba.mit.edu/classes/865.18/people/rob/)
+![](https://fab.cba.mit.edu/classes/865.18/people/rob/Jens_jake_axes.jpg)
+
+*Rob Hart used the chamfer rail axis generator to make his machine, with understandably mixed results*
+
+### [HTMAA 2017 students - machine design project (cba)](https://fab.cba.mit.edu/classes/863.17/CBA/machines/index.html)
+![](http://fab.cba.mit.edu/classes/863.17/CBA/people/burhanazeem/week9/GroupPhoto.jpg)
+
+*The *How to make almost anything* students at MITused the chamfer rail axis generator to make their pancake printing group project machine*
+
+### [HTMAA 2017 students - VanGo - A Watercoloring Machine ](https://fab.cba.mit.edu/classes/863.17/Architecture/machines/index.html)
+![](https://fab.cba.mit.edu/classes/863.17/Architecture/machines/Photos/Software/ambitious_vango.jpg)
+
+*The *How to make almost anything* students at MIT used the chamfer rail axis generator to make their pen plotting group project machine*
+
+### [HTMAA 2017 students - EECS Section Machine Week](https://fab.cba.mit.edu/classes/863.17/EECS/machines/index.html)
+![](https://fab.cba.mit.edu/classes/863.17/EECS/machines/img/img_3517.jpg)
+
+*The *How to make almost anything* students at MIT used the chamfer rail axis generator to make their delta config group project machine*
+
+### [HTMAA 2017 students - Harvard Machine Design: A Light Painting Machine](https://fab.cba.mit.edu/classes/863.17/Harvard/machines/index.html)
+![](https://fab.cba.mit.edu/classes/863.17/Harvard/machines/photos/programming/19.jpg)
+
+*The *How to make almost anything* students at MIT used the chamfer rail axis generator to make their light painting group project machines*
+
+### [Experimental machine by Fab Lab Digicsope fab academy students](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 [![digiscope](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/files/Adricen/img/P1070182.JPG)](http://fab.academany.org/2018/labs/fablabdigiscope/group2018/index.html)
 
 *Multiple purpose machine by Fab Academy students at Fab Lab Digiscope*
@@ -55,7 +82,7 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 ### [Award Plotter - CNC mill variation](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter/README.md)
 [![award-cnc](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/award-plotter/img/27-5mm-aluminium-cut-with-trochoidal-milling-strategy-at-5mm-pass-depth.JPG)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter/README.md)
 
-*CNC mill experiment from extra parts left after award plotter trophy. Became very precise, could easily mill pcbs for small SMD components*
+*CNC mill experiment from extra parts left after award plotter trophy. Became very precise, could easily mill PCBs for small SMD components. But very hard to the the glideblocks correctly*
 
 ### [Award Plotter - pen plotter](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter)
 [![award pen](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/award-plotter/img/00Award-winners-with-the-crown-prince-and-princess.JPG)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/award-plotter)
@@ -72,10 +99,12 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 
 *A milling machine hacked together at FAB12 China, from axes made during axes making workshop*
 
-### [Simple Gantry - laser cutter](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry/README.md)
-[![laser](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/simple-gantry/img/laserengraving.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry/README.md)
+### [Simple Gantry - laser cutter](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry)
+[![laser](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/simple-gantry/img/laserengraving.jpg)](https://github.com/fellesverkstedet/fabricatable-machines-archive/tree/master/simple-gantry)
 
 *A diode based laser cutter. First complete machine made with cnc friendly cycloid rack and pinion and plain bearings*
+
+***
 
 # Sketches and potential future machines
 On the drawing board or in early fabrication state. Feel very welcome to help develop these machines!
