@@ -13,7 +13,10 @@ You can download the files for [individual machines](https://github.com/fellesve
 Feel free to expand and improve all sections of this project and wiki.
 
 ![Self made parts vs storebought](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines-archive/master/hank-medium-format-cnc/img/hank-part-overview.jpg)
-_Storebought parts to the left VS self fabricated part to the right_
+_Storebought parts to the left VS self fabricated part to the right. These parts are for [Hank](https://github.com/fellesverkstedet/fabricatable-machines-archive/blob/master/hank-medium-format-cnc/README.md), a retired machine._
+
+![Cutsheet](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/wood-version-cut-sheets.jpg)
+_Example of cutsheets for CNC milling. These are the parts need for making a wood [Humprhey](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)._
 
 # Getting started
 
