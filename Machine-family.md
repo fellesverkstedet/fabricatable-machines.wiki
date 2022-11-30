@@ -3,15 +3,26 @@ Here is a complete overview of all the machines made with the fabricatable machi
 # Refined machines
 These machines are recommended for reproduction
 
-### [Humphrey - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
-[![Humphrey6](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/humphrey5-at-kuben-cropped.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
 
-*A large format milling machine. This was first machine we made of equal size as the mother machine and has gone through three generations of development*
+### [Humphrey2 - large format CNC mill](https://github.com/Fabricatable-Machines/Humphrey2/blob/main/README.md)
+[![Humphrey2](https://raw.githubusercontent.com/Fabricatable-Machines/Humphrey2/main/img/humphrey2-with-test-objects.JPG)](https://github.com/Fabricatable-Machines/Humphrey2/blob/main/README.md)
+
+*A large format milling machine. Capable of making about 85% of its own parts.*
 
 ***
 
 # Experimental and retired machines
 A an overview of earlier machines. Good to study to learn what went wrong, or to help improve.
+
+### [Hanzo - cartesian research platform](https://github.com/Fabricatable-Machines/Hanzo/blob/main/README.md)
+[![Hanzo](https://raw.githubusercontent.com/Fabricatable-Machines/Hanzo/main/img/hanzo-printing-a-bust-1.JPG)](https://github.com/Fabricatable-Machines/Hanzo/blob/main/README.md)
+
+*An large format machine with an experimental architecture. Design for researching combined additive and subtractive manufacturing and experimenting with different types of automation. Not recommended for reproduction, but can be used as a design reference.*
+
+### [Humphrey - large format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+[![Humphrey6](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/humphrey-large-format-cnc/img/humphrey5-at-kuben-cropped.jpg)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/README.md)
+
+*A large format milling machine. This was the first machine we made of equal size as the mother machine and has gone through three iterations of development*
 
 ### [Humphrey - large format CNC mill, wood gantry](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
 [![Humphrey6](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-with-3dprinthead.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
