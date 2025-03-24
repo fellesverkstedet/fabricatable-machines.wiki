@@ -9,6 +9,10 @@ These machines are recommended for reproduction
 
 *A large format milling machine. Capable of making about 85% of its own parts.*
 
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/img/net-chart-humphrey2.JPG)
+
+*A net chart with our own scores of the design of Humphrey2*
+
 ***
 
 # Experimental and retired machines
@@ -28,6 +32,10 @@ A an overview of earlier machines. Good to study to learn what went wrong, or to
 [![Humphrey6](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/img/wood-humphrey-with-3dprinthead.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/humphrey-large-format-cnc/wood_version_how_to_make.md)
 
 *Naughty, yet nice. An all wood construction version of Humphrey with surprisingly high performance give the construction material*
+
+![](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/wiki-media/img/net-chart-wood-humphrey.JPG)
+
+*A net chart with our own scores of the design of the wood version of Humphrey*
 
 ### [Hedy - small format CNC mill](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
 [![Hedy 1](https://raw.githubusercontent.com/fellesverkstedet/fabricatable-machines/master/hedy-pcb-cnc/img/with_case_on_stage.JPG)](https://github.com/fellesverkstedet/fabricatable-machines/blob/master/hedy-pcb-cnc/readme.md)
